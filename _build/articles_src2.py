@@ -719,7 +719,7 @@ ARTICLES2 += [
 
 <h2>Köln: {{city:Köln}} Stellen</h2>
 <ul>
-<li>[[Ströer Digital Publishing GmbH|Ströer Digital Publishing]]: das Team hinter t-online, {{co:Ströer Digital Publishing GmbH}} Stellen, viele davon am Standort Berlin.</li>
+<li>[[Ströer Digital Publishing GmbH|Ströer Digital Publishing]]: das Team hinter t-online. Die übrigen Digital-Stellen der Ströer-Gruppe, mehrere davon in Köln, stehen bei [[Ströer Media Brands GmbH|Ströer Media Brands]].</li>
 <li>[[FLOYT Mobility GmbH|FLOYT Mobility]] (billiger-mietwagen.de): {{co:FLOYT Mobility GmbH}} Stellen.</li>
 <li>[[Rausgegangen GmbH|Rausgegangen]]: die Event-App, {{co:Rausgegangen GmbH}} Stellen.</li>
 <li>[[AXA Deutschland|AXA]]: {{co:AXA Deutschland}} Stellen in Data, KI und Java-Entwicklung.</li>
