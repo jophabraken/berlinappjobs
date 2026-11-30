@@ -418,6 +418,7 @@ with cf.ThreadPoolExecutor(10) as ex:
 # Careers pages that also list other employers' ads (a job-board widget, the parent group's jobs): an ad is kept only
 # if its hiringOrganization, title or text matches the company's regex; the rest is dropped. Can also be set per
 # company as "employer" in ats_detect.json.
+T_ONLINE = r'wir sind t-online|redaktion t-online|ströer news publishing'
 EMPLOYER = {
     'momox SE': r'\bmomox\b',          # momox.biz/en/career embeds an arbeitnow.com widget with ads from other companies
     'stashcat GmbH': r'\bstashcat\b',  # stashcat.com/karriere links to all of secunet's jobs
@@ -431,6 +432,12 @@ EMPLOYER = {
     'Volkswagen Group Charging GmbH': r'\bElli\b|Volkswagen Group Charging',  # VW group site: a dx.one GmbH ad in Wolfsburg
     # Found 12 Oct: karriere.deka.de lists all DekaBank jobs; 54 of 60 never name S Broker ("KI-Architekt", "Fondsmanager / Aktienanalyst", …).
     'S Broker AG & Co. KG': r'S[ -]?Broker',
+    # Checked 30 Nov: karriere.stroeer.com (crawl, Ströer Digital Publishing) and the SmartRecruiters board
+    # StrerSECoKGaAStrerGruppe (Ströer Media Brands) are the same group-wide Ströer job site, so each ad was listed by both
+    # companies (14 ads, 28 /job/ pages). t-online's own ads ("Wir sind t-online", Ströer News Publishing GmbH) go to the
+    # t-online company, every other group ad to Ströer Media Brands only (its pattern matches any ad that is not t-online's).
+    'Ströer Digital Publishing GmbH': T_ONLINE,
+    'Ströer Media Brands GmbH': r'^(?![\s\S]*(?:' + T_ONLINE + r'))',
 }
 
 # ---- stale jobs (6 Nov 2026): the rails below keep a company's old jobs when its feed or careers site looks broken, which
