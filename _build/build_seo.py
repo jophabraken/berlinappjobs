@@ -76,7 +76,7 @@ UPDATED = {
     'app-jobmarkt-deutschland-2026': '2026-11-09',   # all counts live ({{tokens}}, live_numbers.py), new desc without numbers
     'remote-app-jobs-deutschland': '2026-11-09',   # live remote count
     'mobile-game-studios-germany': '2026-11-23',   # live hiring counts, studios without roles unlinked, link to /en/apps/games/
-    'app-jobs-nrw': '2026-11-23',   # live counts, employers without roles removed, IDnow (Munich) removed, new desc without numbers
+    'app-jobs-nrw': '2026-11-30',   # Ströer line: group ads now listed once, under Ströer Media Brands (was: live counts, 23 Nov)
     'app-jobs-frankfurt-rhein-main': '2026-11-23',   # live counts, employers without roles removed, new desc without numbers
 }
 def modified(a):
