@@ -1,151 +1,144 @@
-# Job refresh 2026-12-04
+# Job refresh 2026-12-05
 
-- API feeds: 261, failed: 32; custom career pages link-checked: 178 links, 3 removed
-- Jobs: 2229 → 2235 (new 62, closed 53, still open 1786)
-- Full descriptions read from job pages: 0 (custom career pages) + 1 (feeds without descriptions, 12 pages checked)
+- API feeds: 261, failed: 31; custom career pages link-checked: 175 links, 2 removed
+- Jobs: 2235 → 2254 (new 75, closed 54, still open 1797)
+- Full descriptions read from job pages: 4 (custom career pages) + 1 (feeds without descriptions, 14 pages checked)
 - Companies that were shown as not hiring and now list jobs: 0
-- Hiring-system detection: 0 companies checked, 0 now read directly
-- Published salaries added: 2; companies kept as-is because of a suspicious result: 0
+- Hiring-system detection: 59 companies checked, 0 now read directly
+- Published salaries added: 5; companies kept as-is because of a suspicious result: 0
 - Jobs already on the board dropped by the app-impact rule (app_roles.py): 0 at 0 companies
 - Result: written
 
 ## Changes by company
 
 - 1. FC Köln (personio): 9 new ads skipped, no impact on the app
-- ABOUT YOU SE & Co. KG (crawl): 64 → 65 jobs (3 closed)
+- ABOUT YOU SE & Co. KG (crawl): 65 → 66 jobs (1 closed)
 - AMBOSS (ashby): 1 new ads skipped, no impact on the app
-- AMBOSS (ashby): 7 → 5 jobs (2 closed)
 - ATP Autoteile GmbH (personio): 1 new ads skipped, no impact on the app
-- AUTOHERO (crawl): 25 → 29 jobs (0 closed)
-- AVIRA (ashby): 36 new ads skipped, no impact on the app
-- AVIRA (ashby): 38 ads from other employers dropped (EMPLOYER rule)
+- AUTOHERO (crawl): 29 → 29 jobs (1 closed)
+- AVIRA (ashby): 37 ads from other employers dropped (EMPLOYER rule)
+- AVIRA (ashby): 39 new ads skipped, no impact on the app
 - AXA Deutschland (crawl): 4 new ads skipped, no impact on the app
 - Aktion Mensch e.V. (personio): 3 new ads skipped, no impact on the app
-- BMW GROUP (crawl): 35 new ads skipped, no impact on the app
-- BMW GROUP (crawl): 52 → 55 jobs (0 closed)
-- BWI GmbH (crawl): 30 → 32 jobs (1 closed)
+- BWI GmbH (crawl): 32 → 30 jobs (2 closed)
+- BWI GmbH (crawl): 8 new ads skipped, no impact on the app
 - Bloomwell GmbH (personio): 1 new ads skipped, no impact on the app
 - Blue Ocean Entertainment AG (personio): 3 new ads skipped, no impact on the app
-- Borussia Dortmund (softgarden): 18 new ads skipped, no impact on the app
+- Borussia Dortmund (softgarden): 17 new ads skipped, no impact on the app
 - Bundesliga Media GmbH (personio): 10 new ads skipped, no impact on the app
 - CEWE (workday): fetch failed, kept 5 jobs. HTTPError: HTTP Error 429: Too Many Requests
+- CHECK24 GmbH (custom): removed 1 dead links
 - CTS EVENTIM AG & Co. KGaA (workday): fetch failed, kept 6 jobs. HTTPError: HTTP Error 429: Too Many Requests
 - DATEV eG (workday): fetch failed, kept 56 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- DER SPIEGEL GmbH & Co. KG (softgarden): 13 new ads skipped, no impact on the app
+- DER SPIEGEL GmbH & Co. KG (softgarden): 12 new ads skipped, no impact on the app
 - DTN Germany GmbH (workday): fetch failed, kept 0 jobs. HTTPError: HTTP Error 429: Too Many Requests
 - Debeka (workday): fetch failed, kept 16 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- DeepL (ashby): 3 → 2 jobs (1 closed)
-- Deichmann SE (crawl): 7 new ads skipped, no impact on the app
-- Dirk Rossmann GmbH (crawl): 16 → 16 jobs (1 closed)
+- Deichmann SE (crawl): 30 new ads skipped, no impact on the app
+- Dirk Rossmann GmbH (crawl): 16 → 15 jobs (1 closed)
 - EGYM (ashby): 1 new ads skipped, no impact on the app
-- EGYM (ashby): 32 → 35 jobs (0 closed)
-- ERGO Group AG (crawl): 1 new ads skipped, no impact on the app
-- EWE AG (workday): 6 → 3 jobs (3 closed)
-- Enpal B.V. (ashby): 163 new ads skipped, no impact on the app
-- FRITZ! GmbH (crawl): 4 → 3 jobs (1 closed)
+- EGYM (ashby): 35 → 36 jobs (1 closed)
+- ERGO Group AG (crawl): 2 new ads skipped, no impact on the app
+- ERGO Group AG (crawl): 9 → 10 jobs (0 closed)
+- EWE AG (workday): 3 → 6 jobs (0 closed)
+- EnBW AG (crawl): 5 → 5 jobs (1 closed)
+- Enpal B.V. (ashby): 165 new ads skipped, no impact on the app
+- Europa-Park GmbH & Co Mack KG (crawl): 1 new ads skipped, no impact on the app
 - Finflow GmbH (personio): 1 new ads skipped, no impact on the app
-- Finflow GmbH (personio): 8 → 7 jobs (1 closed)
-- Flaconi (greenhouse): 10 → 9 jobs (1 closed)
-- Flaconi (greenhouse): 5 new ads skipped, no impact on the app
+- Flaconi (greenhouse): 6 new ads skipped, no impact on the app
+- Flink SE (smartrecruiters): 9 → 9 jobs (1 closed)
 - Flix SE (greenhouse): 2 new ads skipped, no impact on the app
-- Flix SE (greenhouse): 52 → 51 jobs (2 closed)
-- GOREHA GmbH (personio): 1 → 2 jobs (0 closed)
-- GetYourGuide (ashby): 46 → 47 jobs (0 closed)
-- Globus Fachmärkte (crawl): 17 new ads skipped, no impact on the app
-- Governikus Service GmbH (personio): 9 → 9 jobs (1 closed)
-- Grover Group GmbH (greenhouse): 7 → 6 jobs (1 closed)
+- Flix SE (greenhouse): 51 → 50 jobs (2 closed)
+- Freecash (ashby): 23 → 24 jobs (0 closed)
+- GOREHA GmbH (personio): 2 → 3 jobs (1 closed)
+- GetYourGuide (ashby): 1 new ads skipped, no impact on the app
+- GetYourGuide (ashby): 47 → 50 jobs (0 closed)
+- Globus Fachmärkte (crawl): 24 new ads skipped, no impact on the app
+- Haema Blut- und Plasmaspende (crawl): 1 new ads skipped, no impact on the app
 - Handelsblatt GmbH (crawl): 2 new ads skipped, no impact on the app
+- HanseMerkur Krankenversicherung AG (crawl): 2 → 3 jobs (0 closed)
 - HelloFresh SE (greenhouse): 61 new ads skipped, no impact on the app
-- HelloFresh SE (greenhouse): 62 → 66 jobs (2 closed)
-- Holidu GmbH (ashby): 7 → 6 jobs (1 closed)
-- Hörmann KG Antriebstechnik (crawl): 28 new ads skipped, no impact on the app
-- ING Deutschland (crawl): 1 new ads skipped, no impact on the app
-- ING Deutschland (crawl): 7 → 6 jobs (1 closed)
+- HelloFresh SE (greenhouse): 66 → 61 jobs (6 closed)
+- HomeToGo (personio): 9 → 9 jobs (1 closed)
+- Hörmann KG Antriebstechnik (crawl): 29 new ads skipped, no impact on the app
+- ING Deutschland (crawl): 6 → 5 jobs (1 closed)
 - InnoGames GmbH (lever): 2 new ads skipped, no impact on the app
-- JustPlay GmbH (ashby): 5 → 6 jobs (0 closed)
-- JustWatch GmbH (lever): 2 → 3 jobs (0 closed)
 - Kassenärztliche Bundesvereinigung KdöR (crawl): fetch failed, kept 1 jobs. SiteChanged: no job page with JobPosting data among 1 pages (site changed?)
-- LIQUI MOLY GmbH (personio): 22 new ads skipped, no impact on the app
-- LOTTO24 (ashby): 18 → 19 jobs (0 closed)
-- LVM Versicherung Münster a.G. (crawl): 7 new ads skipped, no impact on the app
-- MAINGAU Energie GmbH (recruitee): 1 → 0 jobs (1 closed)
+- Kaufmännische Krankenkasse - KKH (crawl): 1 new ads skipped, no impact on the app
+- LIQUI MOLY GmbH (personio): 19 new ads skipped, no impact on the app
+- LVM Versicherung Münster a.G. (crawl): 5 new ads skipped, no impact on the app
+- Leipziger Verkehrsbetriebe (crawl): 1 new ads skipped, no impact on the app
 - MAINGAU Energie GmbH (recruitee): 5 new ads skipped, no impact on the app
 - MILES Mobility GmbH (personio): 1 new ads skipped, no impact on the app
+- MILES Mobility GmbH (personio): 22 → 23 jobs (0 closed)
 - Media Pioneer Publishing AG (personio): 19 new ads skipped, no impact on the app
-- Miele & Cie. KG (crawl): 2 new ads skipped, no impact on the app
-- Modepark Röther (crawl): 1 new ads skipped, no impact on the app
+- Modepark Röther (crawl): 1 → 2 jobs (0 closed)
 - MyTherapy (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Müller Handels GmbH & Co. KG (crawl): 1 → 2 jobs (0 closed)
-- Müller Handels GmbH & Co. KG (crawl): 3 new ads skipped, no impact on the app
-- N26 AG (greenhouse): 14 → 16 jobs (1 closed)
-- NeoTaste (ashby): 0 → 1 jobs (0 closed)
-- OBI Home and Garden GmbH (crawl): 2 new ads skipped, no impact on the app
-- OBI Home and Garden GmbH (crawl): 22 → 21 jobs (1 closed)
+- N26 AG (greenhouse): 16 → 17 jobs (0 closed)
+- Nufin GmbH (ashby): 27 → 27 jobs (1 closed)
+- OBI Home and Garden GmbH (crawl): 21 → 19 jobs (2 closed)
 - Olympia-Verlag (crawl): fetch failed, kept 1 jobs. SiteChanged: no job page with JobPosting data among 1 pages (site changed?)
 - Openbank Deutschland AG (workday): fetch failed, kept 3 jobs. HTTPError: HTTP Error 429: Too Many Requests
 - PL Gutscheinsysteme GmbH (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- POCO Einrichtungsmärkte GmbH (crawl): 3 new ads skipped, no impact on the app
-- Parfümerie Akzente GmbH (crawl): 10 new ads skipped, no impact on the app
-- Parfümerie Akzente GmbH (crawl): 18 → 17 jobs (1 closed)
-- Parfümerie Douglas GmbH (crawl): 16 → 14 jobs (2 closed)
-- Parfümerie Douglas GmbH (crawl): 7 new ads skipped, no impact on the app
-- Personio SE & Co KG (personio): 10 → 11 jobs (0 closed)
-- Pohl-Boskamp Digital Health GmbH (crawl): 10 → 11 jobs (0 closed)
+- Parfümerie Akzente GmbH (crawl): 17 → 17 jobs (2 closed)
+- Parfümerie Akzente GmbH (crawl): 4 new ads skipped, no impact on the app
+- Parfümerie Douglas GmbH (crawl): 14 → 14 jobs (2 closed)
+- Parfümerie Douglas GmbH (crawl): 5 new ads skipped, no impact on the app
+- Personio SE & Co KG (personio): 11 → 12 jobs (0 closed)
 - PowerUs (ashby): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- QUIN Technologies GmbH (personio): 6 → 5 jobs (2 closed)
+- Preventicus GmbH (custom): removed 1 dead links
 - REGIOCAST GmbH & Co.KG (softgarden): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Raisin SE (greenhouse): 26 → 24 jobs (2 closed)
-- Relevo (personio): 1 → 2 jobs (0 closed)
-- Robert Bosch GmbH (smartrecruiters): 53 → 55 jobs (2 closed)
-- S Broker AG & Co. KG (crawl): 17 ads from other employers dropped (EMPLOYER rule)
-- S Broker AG & Co. KG (crawl): 3 new ads skipped, no impact on the app
-- S-Bahn Berlin (crawl): 13 → 15 jobs (0 closed)
-- S-Bahn Berlin (crawl): 4 new ads skipped, no impact on the app
+- Robert Bosch GmbH (smartrecruiters): 55 → 57 jobs (0 closed)
+- S Broker AG & Co. KG (crawl): 16 ads from other employers dropped (EMPLOYER rule)
+- S-Bahn Berlin (crawl): 15 → 18 jobs (3 closed)
+- S-Bahn Berlin (crawl): 3 new ads skipped, no impact on the app
 - S-Payment GmbH (workday): fetch failed, kept 7 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- Scalable AG (smartrecruiters): 107 → 111 jobs (0 closed)
-- Schwarz Digits IT KG (crawl): 12 ads from other employers dropped (EMPLOYER rule)
-- Schwarz Digits IT KG (crawl): 4 new ads skipped, no impact on the app
+- SOFTGAMES Mobile Entertainment Services (recruitee): 5 → 5 jobs (2 closed)
+- Sanacorp Pharmahandel GmbH (crawl): 1 new ads skipped, no impact on the app
+- Scalable AG (smartrecruiters): 111 → 109 jobs (5 closed)
+- Schwarz Digits IT KG (crawl): 13 ads from other employers dropped (EMPLOYER rule)
+- Schwarz Digits IT KG (crawl): 3 new ads skipped, no impact on the app
 - Sdui (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Sixt (crawl): 1 new ads skipped, no impact on the app
 - Springer Medizin Verlag GmbH (workday): fetch failed, kept 1 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- Ströer Digital Publishing GmbH (crawl): 15 ads from other employers dropped (EMPLOYER rule)
+- Stepstone (smartrecruiters): 67 → 73 jobs (0 closed)
+- Ströer Digital Publishing GmbH (crawl): 14 ads from other employers dropped (EMPLOYER rule)
 - Ströer Media Brands GmbH (smartrecruiters): 1 ads from other employers dropped (EMPLOYER rule)
-- SumUp (greenhouse): 43 → 39 jobs (5 closed)
-- TUI Hotel Betriebsgesellschaft mbH (crawl): 2 new ads skipped, no impact on the app
-- Targobank AG (crawl): 2 new ads skipped, no impact on the app
-- Taxfix SE (ashby): 6 → 7 jobs (0 closed)
-- TeleClinic GmbH (custom): removed 1 dead links
-- Thalia Bücher GmbH (crawl): 5 new ads skipped, no impact on the app
+- Ströer Media Brands GmbH (smartrecruiters): 15 → 14 jobs (1 closed)
+- SumUp (greenhouse): 39 → 40 jobs (0 closed)
+- TUI Hotel Betriebsgesellschaft mbH (crawl): 13 new ads skipped, no impact on the app
+- Targobank AG (crawl): 7 new ads skipped, no impact on the app
+- Taxfix SE (ashby): 7 → 9 jobs (0 closed)
+- TeamBank AG (crawl): 3 → 2 jobs (1 closed)
+- TeamViewer (teamtailor): 19 → 20 jobs (0 closed)
+- Thalia Bücher GmbH (crawl): 3 new ads skipped, no impact on the app
 - Too Good To Go (greenhouse): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Tutao GmbH (custom): removed 2 dead links
+- Trade Republic Bank GmbH (greenhouse): 34 → 35 jobs (0 closed)
+- TÜV NORD Service GmbH & Co. KG (crawl): 6 new ads skipped, no impact on the app
 - Urban Sports GmbH (greenhouse): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Verivox GmbH (personio): 7 → 8 jobs (0 closed)
 - Volkswagen Group Charging GmbH (crawl): 45 ads from other employers dropped (EMPLOYER rule)
-- WEB.DE (crawl): 14 → 13 jobs (1 closed)
-- Wertgarantie Beteiligungen GmbH (crawl): 2 new ads skipped, no impact on the app
-- Wertgarantie Beteiligungen GmbH (crawl): 4 → 5 jobs (0 closed)
+- WEB.DE (crawl): 2 new ads skipped, no impact on the app
 - Wolt (greenhouse): 17 new ads skipped, no impact on the app
-- Wolt (greenhouse): 31 → 34 jobs (0 closed)
 - Wolters Kluwer Tax & Accounting Deutschland GmbH (workday): fetch failed, kept 38 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- Zalando SE (zalando): 83 → 79 jobs (7 closed)
+- Zalando SE (zalando): 79 → 84 jobs (4 closed)
+- bitiba GmbH (crawl): 9 → 10 jobs (0 closed)
 - celebrate apps (recruitee): 1 new ads skipped, no impact on the app
-- fillibri GmbH & Co. KG (crawl): fetch failed, kept 3 jobs. SiteChanged: no job page with JobPosting data among 3 pages (site changed?)
-- foodora (Delivery Hero) (smartrecruiters): 19 → 18 jobs (1 closed)
-- gematik (personio): 21 new ads skipped, no impact on the app
+- fillibri GmbH & Co. KG (crawl): 3 → 3 jobs (3 closed)
+- foodora (Delivery Hero) (smartrecruiters): 18 → 18 jobs (1 closed)
+- gematik (personio): 20 new ads skipped, no impact on the app
 - home24 SE (softgarden): 1 new ads skipped, no impact on the app
-- idealo internet GmbH (recruitee): 15 → 14 jobs (1 closed)
+- home24 SE (softgarden): 7 → 6 jobs (2 closed)
+- idealo internet GmbH (recruitee): 14 → 15 jobs (1 closed)
 - ifap Service-Institut für Ärzte und Apotheker GmbH (workday): fetch failed, kept 5 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- kaufDA (Bonial) (recruitee): 10 → 8 jobs (2 closed)
 - kfzteile24 GmbH (recruitee): 1 new ads skipped, no impact on the app
 - kv.digital GmbH (crawl): fetch failed, kept 1 jobs. SiteChanged: no job page with JobPosting data among 1 pages (site changed?)
-- momox SE (crawl): 7 → 6 jobs (1 closed)
 - nextbike (personio): 1 new ads skipped, no impact on the app
-- nextbike (personio): 1 → 3 jobs (0 closed)
+- nextbike (personio): 3 → 2 jobs (1 closed)
 - sevDesk GmbH (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - simpleclub GmbH (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - sipgate (crawl): fetch failed, kept 1 jobs. SiteChanged: no job page with JobPosting data among 1 pages (site changed?)
+- smava (greenhouse): 26 → 26 jobs (3 closed)
 - snapAddy GmbH (personio): 1 new ads skipped, no impact on the app
-- snapAddy GmbH (personio): 7 → 6 jobs (1 closed)
 - stashcat GmbH (crawl): 34 ads from other employers dropped (EMPLOYER rule)
 - tonies GmbH (personio): 2 new ads skipped, no impact on the app
+- trivago N.V. (greenhouse): 16 → 17 jobs (0 closed)
 - zollsoft GmbH (personio): 1 new ads skipped, no impact on the app
+- zollsoft GmbH (personio): 58 → 57 jobs (1 closed)

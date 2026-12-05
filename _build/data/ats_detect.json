@@ -101,7 +101,7 @@
   "was": "custom"
  },
  "AOK – Die Gesundheitskasse": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.aok.de/karriere/: 0 jobs, 0 in Germany, 0 match the board"
@@ -125,7 +125,7 @@
   "was": "unknown"
  },
  "AUTODOC SE - Auto Parts Online Store": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://career.autodoc.group/en/: 0 jobs, 0 in Germany, 0 match the board"
@@ -340,7 +340,11 @@
    "https://careers-de-axa.icims.com/jobs/31715/volljurist-datenschutz---governance-%28m-w-d%29/job",
    "https://careers-de-axa.icims.com/jobs/31649/senior-specialist-rechtsdienst-mit-schwerpunkt-immobilienrecht/job",
    "https://careers-de-axa.icims.com/jobs/31595/strategic-project-manager-finance-transformation-%28all-genders%29/job",
-   "https://careers-de-axa.icims.com/jobs/30683/fachspezialist%3ain-kollektive-krankentaggeld-versicherung/job"
+   "https://careers-de-axa.icims.com/jobs/30683/fachspezialist%3ain-kollektive-krankentaggeld-versicherung/job",
+   "https://careers-de-axa.icims.com/jobs/31798/fachberater%3ain-private-vorsorge-f%c3%bcr-die-generalagentur-vorsorge-%26-verm%c3%b6gen-zug/job",
+   "https://careers-de-axa.icims.com/jobs/31768/underwriter-i-construction/job",
+   "https://careers-de-axa.icims.com/jobs/31754/teamleiter-underwriter-lebensversicherung-in-wiesbaden-%28m-w-d%29/job",
+   "https://careers-de-axa.icims.com/jobs/30894/junior-innovation-engineer-%28all-genders%29-%e2%80%93-im-masterstudium/job"
   ],
   "was": "custom"
  },
@@ -417,7 +421,7 @@
   "was": "custom"
  },
  "Atruvia AG": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://karriere.atruvia.de/: 0 jobs, 0 in Germany, 0 match the board"
@@ -459,7 +463,7 @@
   "was": "custom"
  },
  "Axel Springer Deutschland GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://careers.axelspringer.com: URLError",
@@ -604,7 +608,7 @@
   "was": "unknown"
  },
  "BARMER": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://jobs.barmer.de/: 0 jobs, 0 in Germany, 0 match the board"
@@ -1445,7 +1449,8 @@
    "https://bewerbung.budni.de/Stellvertretender-Filialleiter-Vollzeit-Hoheluft-mwd-de-j8774.html",
    "https://bewerbung.budni.de/Stellvertretender-Filialleiter-Vollzeit-Eimsbuettel-mwd-de-j8773.html",
    "https://bewerbung.budni.de/Stellvertretender-Filialleiter-Vollzeit-Heimfeld-mwd-de-j8787.html",
-   "https://bewerbung.budni.de/Warenverraeumung-Teilzeit-18-StdWoche-Volksdorf-mwd-de-j8791.html"
+   "https://bewerbung.budni.de/Warenverraeumung-Teilzeit-18-StdWoche-Volksdorf-mwd-de-j8791.html",
+   "https://bewerbung.budni.de/Filialleiter-Teilzeit-Vollzeit-Hamburg-mwd-de-j8792.html"
   ],
   "was": "custom"
  },
@@ -1971,12 +1976,28 @@
    "https://www.bwi.de/karriere/stellenangebote/job/senior-data-architecture-consultant-m-w-d-67750",
    "https://www.bwi.de/karriere/stellenangebote/job/systems-engineer-system-management-platform-m-w-d-67294",
    "https://www.bwi.de/karriere/stellenangebote/job/devsecops-architekt-cloud-plattform-m-w-d-68920%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
-   "https://www.bwi.de/karriere/stellenangebote/job/senior-devops-platform-engineer-software-defined-defence-m-w-d-71864%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20"
+   "https://www.bwi.de/karriere/stellenangebote/job/senior-devops-platform-engineer-software-defined-defence-m-w-d-71864%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-public-tendering-m-w-d-71956%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-procurement-operations-m-w-d-71953%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-strategic-sourcing-m-w-d-71950%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-demand-and-business-management-m-w-d-71944%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-governance-enabling-m-w-d-71947%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-workplace-vdi-m-w-d-71995%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/logistiker-und-it-allrounder-m-w-d-71887%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/service-coodinator-supervisor-m-w-d-71983%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-public-tendering-m-w-d-71956",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-procurement-operations-m-w-d-71953",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-strategic-sourcing-m-w-d-71950",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-demand-and-business-management-m-w-d-71944",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-governance-enabling-m-w-d-71947",
+   "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-workplace-vdi-m-w-d-71995",
+   "https://www.bwi.de/karriere/stellenangebote/job/logistiker-und-it-allrounder-m-w-d-71887",
+   "https://www.bwi.de/karriere/stellenangebote/job/service-coodinator-supervisor-m-w-d-71983"
   ],
   "was": "custom"
  },
  "Babbel": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://jobs.babbel.com/: 0 jobs, 0 in Germany, 0 match the board"
@@ -2040,7 +2061,7 @@
   "was": "custom"
  },
  "BestSecret GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://careersportal.bestsecret.com/search/?q=&searchResultView=LIST: 45 jobs, 0 in Germany, 0 match the board"
@@ -2073,7 +2094,7 @@
   "was": "join"
  },
  "Blinks Labs GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://www.blinkist.com/en/jobs: HTTPError",
@@ -2092,7 +2113,7 @@
   "was": "unknown"
  },
  "BodyFast GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.bodyfast.app/jobs: 0 jobs, 0 in Germany, 0 match the board"
@@ -2141,7 +2162,7 @@
   "was": "custom"
  },
  "Bundesamt für Bevölkerungsschutz (Deutschland)": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://www.bbk.bund.de/DE/Service/Stellenangebote/stellenangebote_node.html: HTTPError",
@@ -2243,7 +2264,7 @@
   "was": "custom"
  },
  "C&A Mode GmbH & Co. KG": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.c-and-a.com/eu/en/corporate/company/careers/start: 0 jobs, 0 in Germany, 0 match the board"
@@ -2312,7 +2333,7 @@
   "was": "custom"
  },
  "Callosum Software": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://info.tellonym.me/jobs: 0 jobs, 0 in Germany, 0 match the board"
@@ -2343,7 +2364,7 @@
   "was": "custom"
  },
  "Chefkoch GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://team.chefkoch.de/: HTTPError",
@@ -2381,7 +2402,7 @@
   "was": "custom"
  },
  "CodeCheck": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://codecheck-app.com/?page_id=4528: HTTPError",
@@ -2390,7 +2411,7 @@
   "was": "none"
  },
  "Commerzbank AG": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://jobs.commerzbank.com/: 0 jobs, 0 in Germany, 0 match the board"
@@ -2522,7 +2543,8 @@
    "https://karriere.dihk.de/Assistenz-wmd-mit-dem-Schwerpunkt-Gremienarbeit-de-j1482.html",
    "https://karriere.dihk.de/Assistenz-wmd-des-stellvertretenden-Hauptgeschaeftsfuehrer-de-j1483.html",
    "https://karriere.dihk.de/ReferentReferentin-wmd-fuer-das-Thema-Digitaler-Binnenmark-de-j1479.html",
-   "https://karriere.dihk.de/ReferentReferentin-wmd-fuer-das-Thema-EU-Verkehrspolitik-R-de-j1480.html"
+   "https://karriere.dihk.de/ReferentReferentin-wmd-fuer-das-Thema-EU-Verkehrspolitik-R-de-j1480.html",
+   "https://karriere.dihk.de/WerkstudentWerkstudentin-wmd-im-Projekt-ProRecognition-de-j1488.html"
   ],
   "was": "custom"
  },
@@ -2587,7 +2609,7 @@
   "was": "custom"
  },
  "Deca Games": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://deca-games.breezy.hr/: 0 jobs, 0 in Germany, 0 match the board"
@@ -3054,7 +3076,37 @@
    "https://www.deichmann-karriere.de/jobs/2026-39411",
    "https://www.deichmann-karriere.de/jobs/2026-39409",
    "https://www.deichmann-karriere.de/jobs/2026-39408",
-   "https://www.deichmann-karriere.de/jobs/2026-39369"
+   "https://www.deichmann-karriere.de/jobs/2026-39369",
+   "https://www.deichmann-karriere.de/jobs/2026-39470",
+   "https://www.deichmann-karriere.de/jobs/2026-39469",
+   "https://www.deichmann-karriere.de/jobs/2026-39468",
+   "https://www.deichmann-karriere.de/jobs/2026-39467",
+   "https://www.deichmann-karriere.de/jobs/2026-39466",
+   "https://www.deichmann-karriere.de/jobs/2026-39465",
+   "https://www.deichmann-karriere.de/jobs/2026-39462",
+   "https://www.deichmann-karriere.de/jobs/2026-39460",
+   "https://www.deichmann-karriere.de/jobs/2026-39459",
+   "https://www.deichmann-karriere.de/jobs/2026-39458",
+   "https://www.deichmann-karriere.de/jobs/2026-39456",
+   "https://www.deichmann-karriere.de/jobs/2026-39455",
+   "https://www.deichmann-karriere.de/jobs/2026-39454",
+   "https://www.deichmann-karriere.de/jobs/2026-39452",
+   "https://www.deichmann-karriere.de/jobs/2026-39449",
+   "https://www.deichmann-karriere.de/jobs/2026-39448",
+   "https://www.deichmann-karriere.de/jobs/2026-39446",
+   "https://www.deichmann-karriere.de/jobs/2026-39445",
+   "https://www.deichmann-karriere.de/jobs/2026-39443",
+   "https://www.deichmann-karriere.de/jobs/2026-39442",
+   "https://www.deichmann-karriere.de/jobs/2026-39440",
+   "https://www.deichmann-karriere.de/jobs/2026-39439",
+   "https://www.deichmann-karriere.de/jobs/2026-39437",
+   "https://www.deichmann-karriere.de/jobs/2026-39436",
+   "https://www.deichmann-karriere.de/jobs/2026-39435",
+   "https://www.deichmann-karriere.de/jobs/2026-39434",
+   "https://www.deichmann-karriere.de/jobs/2026-39432",
+   "https://www.deichmann-karriere.de/jobs/2026-39429",
+   "https://www.deichmann-karriere.de/jobs/2026-39428",
+   "https://www.deichmann-karriere.de/jobs/2026-39427"
   ],
   "was": "custom"
  },
@@ -3269,7 +3321,11 @@
    "https://jobs.tagesspiegel.de/job/software-anwendungsberater-pflege-m-w-d.2092294445.html",
    "https://jobs.tagesspiegel.de/job/fachkraft-fuer-reinigung-m-w-d.2092299905.html",
    "https://jobs.tagesspiegel.de/job/nachtragsmanager-in-m-w-d.2092295285.html",
-   "https://jobs.tagesspiegel.de/job/kuechenhilfe-beikoch-beikoechin-m-w-d.2092289805.html"
+   "https://jobs.tagesspiegel.de/job/kuechenhilfe-beikoch-beikoechin-m-w-d.2092289805.html",
+   "https://jobs.tagesspiegel.de/job/leitung-des-referats-studium-und-lehre-m-w-d.2092885765.html",
+   "https://jobs.tagesspiegel.de/job/leitung-hochschulrecht-stellvertretende-abteilungsleitung-studienangelegenheiten-m-w-d.2092884255.html",
+   "https://jobs.tagesspiegel.de/job/social-media-redakteur-in-w-m-d.2092876275.html",
+   "https://jobs.tagesspiegel.de/job/referent-fuer-erneuerbare-energien-w-m-d.2086013195.html"
   ],
   "was": "unknown"
  },
@@ -3280,7 +3336,7 @@
   "was": "custom"
  },
  "Deutsche Bahn": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://db.jobs: 0 jobs, 0 in Germany, 0 match the board"
@@ -3304,7 +3360,7 @@
   "was": "custom"
  },
  "Deutsche Post AG": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://careers.dhl.com/: 0 jobs, 0 in Germany, 0 match the board"
@@ -3320,7 +3376,7 @@
   "was": "personio"
  },
  "Deutsche Telekom AG": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://careers.telekom.com/de: 0 jobs, 0 in Germany, 0 match the board"
@@ -3361,7 +3417,7 @@
   "was": "custom"
  },
  "Deutscher Wetterdienst": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://www.dwd.de/DE/karriere/karriere_node.html: HTTPError",
@@ -3429,7 +3485,7 @@
   "was": "custom"
  },
  "DoctorBox": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "join https://join.com/companies/doctorbox: 0 jobs, 0 in Germany, 0 match the board",
@@ -3661,7 +3717,9 @@
    "https://careers.munichre.com/de/stellenbeschreibung/dusseldorf/leiter-grundsatz-und-strategie-investmentprodukte-m-w-d/3382/47440917824",
    "https://careers.munichre.com/de/stellenbeschreibung/dusseldorf/leiter-grundsatz-und-strategie-investmentprodukte-m-w-d/3382/47433177792",
    "https://careers.munichre.com/de/stellenbeschreibung/nurnberg/praktikant-product-cluster-dialog-sales-and-support-m-w-d/3382/47430235776",
-   "https://careers.munichre.com/de/stellenbeschreibung/hamburg/werkstudent-reservierung-leben-klassik-m-w-d/3382/47452284928"
+   "https://careers.munichre.com/de/stellenbeschreibung/hamburg/werkstudent-reservierung-leben-klassik-m-w-d/3382/47452284928",
+   "https://careers.munichre.com/de/stellenbeschreibung/koln/hauptprojektleiter-m-w-d/3382/47485200512",
+   "https://careers.munichre.com/de/stellenbeschreibung/dusseldorf/dusseldorf-ausbildung-kaufleute-m-w-d-fur-versicherungen-und-finanzanlagen-makler-schaden-unfall/3194/47485129984"
   ],
   "was": "custom"
  },
@@ -3869,7 +3927,29 @@
    "https://careers.enbw.com/global/en/job/EBQEBQGLOBAL23650EXTERNALENGLOBAL/Teamleiter-Ingenieurbau-Wasserversorgung-w-m-d",
    "https://careers.enbw.com/global/en/job/EBQEBQGLOBAL26050EXTERNALENGLOBAL/Werkstudent-IT-Controlling-Business-Partner-Support-w-m-d",
    "https://careers.enbw.com/global/en/job/EBQEBQGLOBAL25779EXTERNALENGLOBAL/Werkstudent-Projektentwicklung-Windenergie-w-m-d",
-   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25599EXTERNALDEDE/Platform-DevOps-Engineer-Linux-Kubernetes-w-m-d-C-TIPCP"
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25599EXTERNALDEDE/Platform-DevOps-Engineer-Linux-Kubernetes-w-m-d-C-TIPCP",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25841EXTERNALDEDE/Web-Solution-Platform-Engineer-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26173EXTERNALDEDE/Werkstudent-CRM-Kundenportal-und-Angebotscenter-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL24320EXTERNALDEDE/Software-Engineer-C-NET-Azure-Cloud-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25828EXTERNALDEDE/Microsoft-365-Office-Apps-Administrator-Support-Engineer-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26039EXTERNALDEDE/Senior-BI-Power-Platform-Developer-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25757EXTERNALDEDE/Endur-Developer-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25755EXTERNALDEDE/Java-Developer-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26200EXTERNALDEDE/Werkstudent-w-m-d-Workflow-Automatisierung-und-KI",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL24325EXTERNALDEDE/SharePoint-Solution-Developer-SPFx-M365-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25580EXTERNALDEDE/Software-Engineer-CRM-Full-Stack-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25758EXTERNALDEDE/Senior-Full-Stack-Software-Engineer-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26035EXTERNALDEDE/Senior-Data-Engineer-Azure-Databricks-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26040EXTERNALDEDE/Junior-Power-BI-Developer-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26168EXTERNALDEDE/Cloud-Engineer-C-Kotlin-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25930EXTERNALDEDE/Junior-Fullstack-Developer-NET-Angular-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25760EXTERNALDEDE/Senior-Developer-for-Power-Platform-Dynamics-365-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL24319EXTERNALDEDE/Professional-Security-DevOps-Engineer-Azure-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26057EXTERNALDEDE/Werkstudent-Backend-Development-for-scale-Data-Hub-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL24459EXTERNALDEDE/Lead-Developer-for-Dynamics-365-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26038EXTERNALDEDE/Senior-Cloud-Platform-Engineer-Azure-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25756EXTERNALDEDE/Senior-Java-Developer-f-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25694EXTERNALDEDE/Engineering-Manager-Mobile-Backend-f-m-d"
   ],
   "was": "custom"
  },
@@ -4034,7 +4114,8 @@
    "https://jobs.europapark.de/de/job/kommunikationsmanager-mwd",
    "https://jobs.europapark.de/de/job/pressereferent-mwd-der-unternehmenskommunikation",
    "https://jobs.europapark.de/de/job/logistiker-mwd-im-bereich-veranstaltungsmanagement",
-   "https://jobs.europapark.de/de/job/produktmanager-mwd-marketing"
+   "https://jobs.europapark.de/de/job/produktmanager-mwd-marketing",
+   "https://jobs.europapark.de/de/job/junior-producer-mwd-bei-mack-one-campus"
   ],
   "was": "custom"
  },
@@ -4057,7 +4138,7 @@
   "was": "custom"
  },
  "FDG Entertainment GmbH & Co.KG": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.fdg-entertainment.com/jobs: 0 jobs, 0 in Germany, 0 match the board"
@@ -4315,7 +4396,8 @@
    "https://www.fitx.de/fitness-jobs/69063496",
    "https://www.fitx.de/fitness-jobs/69169262",
    "https://www.fitx.de/fitness-jobs/69169102",
-   "https://www.fitx.de/fitness-jobs/69167402"
+   "https://www.fitx.de/fitness-jobs/69167402",
+   "https://www.fitx.de/fitness-jobs/69192107"
   ],
   "was": "softgarden"
  },
@@ -4331,7 +4413,7 @@
   "was": "greenhouse"
  },
  "Flaregames": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://www.flaregames.com/careers: HTTPError",
@@ -4340,7 +4422,7 @@
   "was": "none"
  },
  "Fox & Sheep": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [],
   "was": "none"
@@ -4355,7 +4437,7 @@
   "was": "unknown"
  },
  "Freeletics": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.freeletics.com/en/corporate/jobs/: 0 jobs, 0 in Germany, 0 match the board"
@@ -4363,7 +4445,7 @@
   "was": "custom"
  },
  "Fressnapf": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://jobs.fressnapf-maxizoo.com/de/: 0 jobs, 0 in Germany, 0 match the board"
@@ -4408,7 +4490,7 @@
   "was": "custom"
  },
  "GameDuell": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://inside.gameduell.com/jobs/: 0 jobs, 0 in Germany, 0 match the board"
@@ -4962,7 +5044,31 @@
    "https://www.globus-baumarkt.de/info/karriere/job/?id=67129590",
    "https://www.globus-baumarkt.de/info/karriere/job/?id=67149660",
    "https://www.globus-baumarkt.de/info/karriere/job/?id=67131310",
-   "https://www.globus-baumarkt.de/info/karriere/job/?id=67140720"
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=67140720",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69200737",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69200542",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69200492",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69199767",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69155462",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69199192",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69199127",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69196782",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69196707",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69130122",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69193222",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69193007",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69191647",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69190892",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69189792",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69189707",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69189692",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69189527",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69188772",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69189057",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69189037",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69188997",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69188757",
+   "https://www.globus-baumarkt.de/info/karriere/job/?id=69188562"
   ],
   "was": "custom"
  },
@@ -5112,7 +5218,8 @@
    "https://karriere.haema.de/jobs/medizinische-fachkraft-m-w-d-vollzeit-in-dresden/7e29d4c1-8ec2-4b19-bb55-2e117c25e0ac",
    "https://karriere.haema.de/jobs/ausbildung-zur-medizinischen-fachangestellten-m-w-d-in-fuerth/695a01f6-f441-4813-8106-bc8effac8f10",
    "https://karriere.haema.de/jobs/medizinische-fachangestellte-m-w-d-in-leipzig-connewitz/feac224b-ec77-4ae0-84fd-604905e67195",
-   "https://karriere.haema.de/jobs/medizinische-fachangestellt-m-w-d-fuer-die-venenpunktion-im-spendesaal-in-berlin-wedding/e05199c9-3376-4ab0-a5e7-a5527b60671c"
+   "https://karriere.haema.de/jobs/medizinische-fachangestellt-m-w-d-fuer-die-venenpunktion-im-spendesaal-in-berlin-wedding/e05199c9-3376-4ab0-a5e7-a5527b60671c",
+   "https://karriere.haema.de/jobs/medizinischer-assistent-m-w-d-in-dresden-elbepark/4eb4e927-6689-491d-ae18-fc67d8ad2bcc"
   ],
   "was": "custom"
  },
@@ -5222,7 +5329,9 @@
    "https://karriere.handelsblattgroup.com/Werkstudentin-im-Bereich-Kreation-gn-de-j3151.html",
    "https://karriere.handelsblattgroup.com/Business-Manager-Salesforce-Administration-gn-de-j3156.html",
    "https://karriere.handelsblattgroup.com/Lead-Concepter-gn-de-j3158.html",
-   "https://karriere.handelsblattgroup.com/Werkstudentin-Projektmanagement-Kreation-gn-de-j3157.html"
+   "https://karriere.handelsblattgroup.com/Werkstudentin-Projektmanagement-Kreation-gn-de-j3157.html",
+   "https://karriere.handelsblattgroup.com/Director-Sales-Revenue-gn-de-j3153.html",
+   "https://karriere.handelsblattgroup.com/Sales-Managerin-Health-Longevity-gn-de-j3161.html"
   ],
   "was": "custom"
  },
@@ -6147,7 +6256,36 @@
    "https://jobs.hoermann.de/?yid=4683&sid=566bbaa307c579eb89fb056f6134f7c9",
    "https://jobs.hoermann.de/?yid=4888&sid=566bbaa307c579eb89fb056f6134f7c9",
    "https://jobs.hoermann.de/?yid=5065&sid=566bbaa307c579eb89fb056f6134f7c9",
-   "https://jobs.hoermann.de/?yid=5076&sid=566bbaa307c579eb89fb056f6134f7c9"
+   "https://jobs.hoermann.de/?yid=5076&sid=566bbaa307c579eb89fb056f6134f7c9",
+   "https://jobs.hoermann.de/?yid=4963&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=5020&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=5032&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=5074&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=5075&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4910&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4737&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4940&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4975&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4911&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4929&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4977&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4936&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4976&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4999&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=5079&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4670&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4841&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=5014&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4894&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=5066&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4903&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4870&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4967&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4735&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4683&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=4888&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=5065&sid=e90e545d94b55b6ec241605f4fd4f4e7",
+   "https://jobs.hoermann.de/?yid=5076&sid=e90e545d94b55b6ec241605f4fd4f4e7"
   ],
   "was": "custom"
  },
@@ -6417,7 +6555,7 @@
   "was": "custom"
  },
  "Joyride GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "join https://join.com/companies/jaumo: 0 jobs, 0 in Germany, 0 match the board",
@@ -6547,7 +6685,8 @@
    "https://www.kkh.de/karriere/stellenangebote/it-system-engineer-m-w-d-network-security-hannover-17122",
    "https://www.kkh.de/karriere/stellenangebote/it-system-engineer-m-w-d-unified-communications-hannover-17125",
    "https://www.kkh.de/karriere/stellenangebote/analytiker-m-w-d-im-arzneimittelmanagement-hannover-17096",
-   "https://www.kkh.de/karriere/stellenangebote/apotheker-w-m-d-hannover-17100"
+   "https://www.kkh.de/karriere/stellenangebote/apotheker-w-m-d-hannover-17100",
+   "https://www.kkh.de/karriere/stellenangebote/medizinischer-experte-m-w-d-fuer-unser-versorgungsmanagement-hannover-17036"
   ],
   "was": "custom"
  },
@@ -6573,10 +6712,10 @@
   "was": "custom"
  },
  "King": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "https://careers.king.com/sitemap.xml",
   "log": [
-   "crawl https://careers.king.com/: 16 jobs, 0 in Germany, 0 match the board"
+   "crawl https://careers.king.com/: 5 jobs, 0 in Germany, 0 match the board"
   ],
   "was": "custom"
  },
@@ -6633,7 +6772,7 @@
   "was": "custom"
  },
  "KptnCook GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.kptncook.com/jobs: 0 jobs, 0 in Germany, 0 match the board"
@@ -6675,7 +6814,7 @@
   "was": "custom"
  },
  "LEO GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://dict.leo.org/pages/about/ende/jobs_de.html: HTTPError",
@@ -6684,7 +6823,7 @@
   "was": "none"
  },
  "LITE Games": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.lite.games/jobs/: 0 jobs, 0 in Germany, 0 match the board"
@@ -7350,7 +7489,12 @@
    "https://karriere.lvm.de/jobs/agenturinhaber-als-versicherungskaufmann-oder-versicherungsfachmann-m-w-d-10725",
    "https://karriere.lvm.de/jobs/agenturinhaber-als-versicherungskaufmann-oder-versicherungsfachmann-m-w-d-10723",
    "https://karriere.lvm.de/jobs/agenturnachfolger-mit-bestandsuebernahme-als-versicherungskaufmann-oder-versicherungsfachmann-m-w-d-10726",
-   "https://karriere.lvm.de/jobs/sap-basis-administrator-m-w-d-10654"
+   "https://karriere.lvm.de/jobs/sap-basis-administrator-m-w-d-10654",
+   "https://karriere.lvm.de/jobs/ausbildung-zum-kaufmann-fuer-versicherungen-und-finanzanlagen-m-w-d-in-schoeppingen-10717",
+   "https://karriere.lvm.de/jobs/vertriebsmitarbeiter-kundenberater-auch-quereinsteiger-m-w-d-in-voll-oder-teilzeit-im-innen-und-aussendienst-10730",
+   "https://karriere.lvm.de/jobs/versicherungskaufmann-oder-versicherungsfachmann-als-innendienstmitarbeiter-m-w-d-in-teilzeit-20h-woche-10732",
+   "https://karriere.lvm.de/jobs/versicherungskaufmann-oder-versicherungsfachmann-als-innendienstmitarbeiter-m-w-d-in-teilzeit-20h-woche-10733",
+   "https://karriere.lvm.de/jobs/innendienstmitarbeiter-auch-quereinsteiger-m-w-d-in-voll-oder-teilzeit-10734"
   ],
   "was": "custom"
  },
@@ -7408,7 +7552,8 @@
    "https://www.l.de/karriere/stellenangebote/angebot/1669256--sachbearbeiter-m-w-d-grundstuecksrecht/",
    "https://www.l.de/karriere/stellenangebote/angebot/1669255-werkstudent-m-w-d---technik-digitalisierung/",
    "https://www.l.de/karriere/stellenangebote/angebot/2225-1075-spezialmonteur-m-w-d-netzbetrieb-messtechnik/",
-   "https://www.l.de/karriere/stellenangebote/angebot/1669258-applikationsbetreuer-m-w-d/"
+   "https://www.l.de/karriere/stellenangebote/angebot/1669258-applikationsbetreuer-m-w-d/",
+   "https://www.l.de/karriere/stellenangebote/angebot/1669259-it-application-manager---vertrieb-ticketing-m-w-d/"
   ],
   "was": "custom"
  },
@@ -7421,7 +7566,7 @@
   "was": "unknown"
  },
  "Lidl": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://jobs.lidl.de: 0 jobs, 0 in Germany, 0 match the board"
@@ -7479,7 +7624,7 @@
   "was": "custom"
  },
  "Lufthansa Group": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.lufthansagroup.careers/: 0 jobs, 0 in Germany, 0 match the board"
@@ -7690,7 +7835,7 @@
   "was": "none"
  },
  "McDonald's Deutschland LLC": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://karriere.mcdonalds.de/jobangebote/: HTTPError",
@@ -8260,7 +8405,7 @@
   "was": "unknown"
  },
  "NEW YORKER Marketing & Media International GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://jobs.newyorker.de/: 0 jobs, 0 in Germany, 0 match the board"
@@ -8311,7 +8456,7 @@
   "was": "custom"
  },
  "Nero AG": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "bamboohr https://nerointernal.bamboohr.com/careers: 0 jobs, 0 in Germany, 0 match the board",
@@ -8598,7 +8743,7 @@
   "was": "join"
  },
  "Otto GmbH & Co. KGaA": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.otto.de/jobs: 0 jobs, 0 in Germany, 0 match the board"
@@ -9131,7 +9276,11 @@
    "https://careers.douglas.group/de/jobs/Wien-Beauty-Expert-in-V%C3%B6sendorf%2C-SCS-%28wmx%29/1379532655/",
    "https://careers.douglas.group/de/jobs/Hamburg-Director-Product-&amp;-Technology-CPTO-parfumdreams-&amp;-Niche-Beauty-%28wmx%29/1379594555/",
    "https://careers.douglas.group/de/jobs/Hamburg-Director-Product-&amp;-Technology-CPTO-parfumdreams-&amp;-Niche-Beauty-%28fmx%29/1379594455/",
-   "https://careers.douglas.group/de/jobs/Heidelberg-Beauty-Expert-Heidelberg-%28wmx%29/1379492755/"
+   "https://careers.douglas.group/de/jobs/Heidelberg-Beauty-Expert-Heidelberg-%28wmx%29/1379492755/",
+   "https://careers.douglas.group/de/jobs/D%C3%BCsseldorf-Senior-Manager-Supply-Chain-Process-Excellence-%28mwd%29/1379651955/",
+   "https://careers.douglas.group/de/jobs/D%C3%BCsseldorf-Senior-Manager-Supply-Chain-Process-Excellence-%28fmx%29/1379652055/",
+   "https://careers.douglas.group/de/jobs/Cuneo-Store-Manager-Cuneo-%28fmx%29/1379670355/",
+   "https://careers.douglas.group/de/jobs/D%C3%BCsseldorf-%28Junior%29-Consultant-SAP-SuccessFactors-%28wmx%29/1373329155/"
   ],
   "was": "custom"
  },
@@ -9659,7 +9808,12 @@
    "https://careers.douglas.group/en/jobs/D%C3%BCsseldorf-Manager-Digital-Platform-Strategy-CX-%28fmx%29/1371403955/",
    "https://careers.douglas.group/de/jobs/D%C3%BCsseldorf-Manager-Digital-Platform-Strategy-CX-%28wmx%29/1371404055/",
    "https://careers.douglas.group/en/jobs/D%C3%BCsseldorf-Manager-Retail-Operations-%28fmx%29/1370312255/",
-   "https://careers.douglas.group/de/jobs/D%C3%BCsseldorf-Manager-Retail-Operations-%28wmx%29-fixed-term-contract-24-months/1370312355/"
+   "https://careers.douglas.group/de/jobs/D%C3%BCsseldorf-Manager-Retail-Operations-%28wmx%29-fixed-term-contract-24-months/1370312355/",
+   "https://careers.douglas.group/de/jobs/D%C3%BCsseldorf-%28Junior%29-Consultant-SAP-SuccessFactors-%28wmx%29/1373329155/",
+   "https://careers.douglas.group/en/jobs/D%C3%BCsseldorf-%28Junior%29-Consultant-SAP-SuccessFactors-%28fmx%29/1373329055/",
+   "https://careers.douglas.group/it/jobs/Cuneo-Store-Manager-Cuneo-%28fmx%29/1379670355/",
+   "https://careers.douglas.group/en/jobs/D%C3%BCsseldorf-Senior-Manager-Supply-Chain-Process-Excellence-%28fmx%29/1379652055/",
+   "https://careers.douglas.group/de/jobs/D%C3%BCsseldorf-Senior-Manager-Supply-Chain-Process-Excellence-%28mwd%29/1379651955/"
   ],
   "was": "custom"
  },
@@ -9693,7 +9847,7 @@
   "was": "softgarden"
  },
  "Playa Games": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.playa-games.com/career/index.html: 0 jobs, 0 in Germany, 0 match the board"
@@ -9935,7 +10089,7 @@
   "was": "custom"
  },
  "RTL interactive GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://karriere.rtl.de/: URLError",
@@ -10412,7 +10566,10 @@
    "https://db.jobs/de-de/Suche/Senior-Projektleiter-in-Bauherrenvertreter-in-fuer-Bahnhofsproj-13638508",
    "https://db.jobs/de-de/Suche/Bezirksleiter-in-Oberbau-mit-Anlagenverantwortung-13638750",
    "https://db.jobs/de-de/Suche/Fahrbahnmechaniker-in-Oberbau-Meister-in-Gleisbau-13638826",
-   "https://db.jobs/de-de/Suche/Ingenieur-in-Projektmanagement-13639026"
+   "https://db.jobs/de-de/Suche/Ingenieur-in-Projektmanagement-13639026",
+   "https://db.jobs/de-de/Suche/Oberleitungsmonteur-in-als-Praxisvermittler-in-Trainer-in-fuer--13580092",
+   "https://db.jobs/de-de/Suche/Truppfuehrer-in-Oberbau-13600182",
+   "https://db.jobs/de-de/Suche/Meister-in-Gleisbau-13603944"
   ],
   "was": "custom"
  },
@@ -10562,7 +10719,8 @@
    "https://karriere.sanacorp.de/Koordinator-mwd-Elektrotechnik-Region-Nord-de-j2119.html",
    "https://karriere.sanacorp.de/Abteilungsleitung-Warenwirtschaft-mwd-de-j2285.html",
    "https://karriere.sanacorp.de/Mitarbeiter-mwd-Pharmalager-in-Teilzeit-mit-12-20-StdWoche-de-j2281.html",
-   "https://karriere.sanacorp.de/Mitarbeiter-mwd-zentrale-Industrieretoure-de-j2290.html"
+   "https://karriere.sanacorp.de/Mitarbeiter-mwd-zentrale-Industrieretoure-de-j2290.html",
+   "https://karriere.sanacorp.de/Mitarbeiter-mwd-Industrieretoure-de-j2290.html"
   ],
   "was": "custom"
  },
@@ -10786,7 +10944,10 @@
    "https://jobs.schwarz/jobsearch/hr/elektrokonstrukteur-robotersteuerung-premium-robotics-m-w-d-GT5019",
    "https://jobs.schwarz/jobsearch/hr/junior-einkaeufer-beschaffung-international-rechtsberatungsleistungen-m-w-d-GT5470",
    "https://jobs.schwarz/jobsearch/hr/mitarbeiter-backoffice-rosenberg-quartier-m-w-d-befristet-12-monate-GT3980",
-   "https://jobs.schwarz/jobsearch/hr/sekretariat-executive-hr-tarifpolitik-arbeitsrecht-gruppe-in-teilzeit-m-w-d-GT5413"
+   "https://jobs.schwarz/jobsearch/hr/sekretariat-executive-hr-tarifpolitik-arbeitsrecht-gruppe-in-teilzeit-m-w-d-GT5413",
+   "https://jobs.schwarz/jobsearch/hr/junior-spezialist-people-operations-befristet-m-w-d-GT5479",
+   "https://jobs.schwarz/jobsearch/hr/konzeptentwickler-konstruktion-premium-robotics-m-w-d-GT5020",
+   "https://jobs.schwarz/jobsearch/hr/sachbearbeiter-governance-m-w-d-GT5353"
   ],
   "was": "custom"
  },
@@ -10967,10 +11128,10 @@
   "was": "custom"
  },
  "SevenOne Entertainment Group GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
-   "crawl https://jobs.prosiebensat1.com: 44 jobs, 0 in Germany, 0 match the board"
+   "crawl https://jobs.prosiebensat1.com: 42 jobs, 0 in Germany, 0 match the board"
   ],
   "was": "custom"
  },
@@ -11033,7 +11194,7 @@
   "was": "none"
  },
  "Sky Deutschland Fernsehen GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://careers.sky.com/: 0 jobs, 0 in Germany, 0 match the board"
@@ -11059,7 +11220,7 @@
   "was": "custom"
  },
  "SoundCloud": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://soundcloud.com/company/careers: 0 jobs, 0 in Germany, 0 match the board"
@@ -11118,7 +11279,7 @@
   "was": "custom"
  },
  "StarBerry Games": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.starberry.games/careers: 0 jobs, 0 in Germany, 0 match the board"
@@ -11349,7 +11510,7 @@
   "was": "custom"
  },
  "Sunday.gg": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "join https://join.com/companies/sunday: 0 jobs, 0 in Germany, 0 match the board",
@@ -11682,7 +11843,20 @@
    "https://careers.tuigroup.com/en/job/hersonissos/tui-hotel-rep-german-speaking-local-residents-s27/2937/46555656640",
    "https://careers.tuigroup.com/en/job/zurich/reiseexperte-in-m-w-d-zurich-letzipark-40-60/3117/46581068480",
    "https://careers.tuigroup.com/en/job/luton/head-of-operations-river-cruises/2937/47366678336",
-   "https://careers.tuigroup.com/en/job/birmingham/senior-material-supplier/2937/47164574784"
+   "https://careers.tuigroup.com/en/job/birmingham/senior-material-supplier/2937/47164574784",
+   "https://careers.tuigroup.com/en/job/plymouth/retail-deputy-manager/2937/47491760192",
+   "https://careers.tuigroup.com/en/job/newry/retail-travel-advisor/2937/47483135616",
+   "https://careers.tuigroup.com/en/job/hanover/senior-finance-business-partner-marketing-sales-and-ancillaries/2937/47486312640",
+   "https://careers.tuigroup.com/en/job/hanover/finance-analyst-airline-pricing/2937/47483135872",
+   "https://careers.tuigroup.com/en/job/luton/senior-tocc-operational-planning-specialist/2937/47483135808",
+   "https://careers.tuigroup.com/en/job/rijswijk/finance-internship-airline/2937/47483135680",
+   "https://careers.tuigroup.com/en/job/rijswijk/stage-finance-airline/3116/47483132032",
+   "https://careers.tuigroup.com/en/job/corfu/tui-service-support-rep-local-residents-s27/2937/47429743872",
+   "https://careers.tuigroup.com/en/job/madrid/senior-sales-and-growth-lead/2937/47480494080",
+   "https://careers.tuigroup.com/en/job/hamburg/junior-customer-service-training-and-quality-manager-all-gender-schwerpunkt-chatbot/3117/43432008704",
+   "https://careers.tuigroup.com/en/job/kefalonia/tui-airport-rep-kefalonia-local-residents-s27/2937/47227659520",
+   "https://careers.tuigroup.com/en/job/oranjestad/retail-employee-aruba-open-sollicitatie/2937/47463535616",
+   "https://careers.tuigroup.com/en/job/willemstad/stage-human-resources-curacao-september-2027/3116/47463531072"
   ],
   "was": "custom"
  },
@@ -12193,7 +12367,8 @@
    "https://jobs.takko.com/de-de/trier/2571/verkaeufer/teilzeit",
    "https://jobs.takko.com/de-de/trier/2571/filialleiter",
    "https://jobs.takko.com/de-de/neuss/2573",
-   "https://jobs.takko.com/de-de/fuerth/2576"
+   "https://jobs.takko.com/de-de/fuerth/2576",
+   "https://jobs.takko.com/de-de/havixbeck/2456/minijob"
   ],
   "was": "custom"
  },
@@ -12581,7 +12756,14 @@
    "https://jobs.targobank.de/stellenangebote/senior-sachbearbeiter-credit-collections-w-m-d/",
    "https://jobs.targobank.de/stellenangebote/ausbildung-bankkaufmann-wmd-vollzeit-teilzeit-stade-01-08-2027/",
    "https://jobs.targobank.de/stellenangebote/bankkauffrau-versicherungskauffrau-w-m-d-cuxhaven/",
-   "https://jobs.targobank.de/stellenangebote/werkstudent-w-m-d-transaction-management/"
+   "https://jobs.targobank.de/stellenangebote/werkstudent-w-m-d-transaction-management/",
+   "https://jobs.targobank.de/stellenangebote/kaufmann-zum-kundenberater-als-quereinsteiger-w-m-d-ansbach/",
+   "https://jobs.targobank.de/stellenangebote/kaufmann-zum-kundenberater-als-quereinsteiger-w-m-d-nordhausen/",
+   "https://jobs.targobank.de/stellenangebote/kaufmann-zum-kundenbetreuer-im-vertrieb-w-m-d-cuxhaven/",
+   "https://jobs.targobank.de/stellenangebote/praktikum-produktmanagement-girokonten-debitkarten-6-monate/",
+   "https://jobs.targobank.de/stellenangebote/kaufmann-zum-kundenbetreuer-im-vertrieb-m-w-d-waiblingen/",
+   "https://jobs.targobank.de/stellenangebote/bankkauffrau-versicherungskauffrau-w-m-d-waiblingen/",
+   "https://jobs.targobank.de/stellenangebote/bankkaufmann-versicherungskaufmann-im-aussendienst-w-m-d-giessen-wetzlar/"
   ],
   "was": "custom"
  },
@@ -12619,7 +12801,7 @@
   "was": "custom"
  },
  "Techniker Krankenkasse (TK)": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.tk.de/karriere: 0 jobs, 0 in Germany, 0 match the board"
@@ -12665,7 +12847,7 @@
   "was": "custom"
  },
  "Telekom Deutschland GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://careers.telekom.com/de: 0 jobs, 0 in Germany, 0 match the board"
@@ -13159,7 +13341,10 @@
    "https://jobs.thalia.de/offer/mitarbeiter-im-verkauf-m-w-d-in-tei/676c4a91-89e3-4464-8af5-9ed344d67806",
    "https://jobs.thalia.de/offer/leitung-der-buchhandlung-m-w-d/725d61f6-e911-4f1b-b68c-fa3f43e74061",
    "https://jobs.thalia.de/offer/mitarbeiter-im-aussendienst-im-gros/7d910ed7-2e97-4fd3-8519-0f7f1a812196",
-   "https://jobs.thalia.de/offer/mitarbeiter-im-verkauf-m-w-d/be90d601-760a-4a4c-ad18-301a02b56520"
+   "https://jobs.thalia.de/offer/mitarbeiter-im-verkauf-m-w-d/be90d601-760a-4a4c-ad18-301a02b56520",
+   "https://jobs.thalia.de/offer/werkstudent-human-resources-m-w-d/26125ba2-48e3-44ad-becd-212007c73821",
+   "https://jobs.thalia.de/offer/filialleiter-m-w-d/4fd6c9e4-20b0-4a47-8a49-9c7d137ac046",
+   "https://jobs.thalia.de/offer/ausbildung-zum-kaufmann-fur-buroman/e9cba7d2-a842-44c5-ad31-17e1a256454e"
   ],
   "was": "custom"
  },
@@ -13385,7 +13570,13 @@
    "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/ingenieurin-im-bereich-explosionsschutz--12190/",
    "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/leitung-profit-center-gebaeudetechnik-12181/",
    "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/fahrzeugbewerterin-schadengutachtrin-paderborn--12192/",
-   "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/kaufmaennischer-mitarbeiterin-kundenservice-auftragsnachbereitung-12197/"
+   "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/kaufmaennischer-mitarbeiterin-kundenservice-auftragsnachbereitung-12197/",
+   "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/teamassistentin-gesamtbetriebsrat-12214/",
+   "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/referentin-kaufmaennisches-prozess-und-projektmanagement-12223/",
+   "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/mitarbeiterin-aviation-management-support-12225/",
+   "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/kaufmaennischer-mitarbeiterin-kundenservice-auftragsnachbereitung-12209/",
+   "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/disponentin-fuer-personaleinsatz-und-tourenplanung-osnabrueck-12227/",
+   "https://www.tuev-nord-group.com/de/karriere/jobs/detail-page/job-detail/werkstudentin-prozessoptimierung-digitalisierung-im-kundenservice-12218/"
   ],
   "was": "custom"
  },
@@ -13531,7 +13722,8 @@
    "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b0989f8ea74c*/",
    "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b0d8f6275d1b*/",
    "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b10e3323a61c*/",
-   "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b12497bcb9cf*/"
+   "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b12497bcb9cf*/",
+   "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b140c6172a83*/"
   ],
   "was": "unknown"
  },
@@ -13923,7 +14115,7 @@
   "was": "none"
  },
  "Vodafone GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://careers.vodafone.com/de/: 0 jobs, 0 in Germany, 0 match the board"
@@ -14057,7 +14249,9 @@
    "https://www.united-internet.de/jobs-karriere/stellenangebot/sf-6017-werkstudent-wmd-public-affairs/",
    "https://www.united-internet.de/jobs-karriere/stellenangebot/sf-6030-werkstudent-wmd-master-data-management/",
    "https://www.united-internet.de/jobs-karriere/stellenangebot/sf-5996-senior-manager-group-treasury-wmd/",
-   "https://www.united-internet.de/jobs-karriere/stellenangebot/sf-5860-ausbildung-fachinformatiker-wmd-fachrichtung-systemintegration-in-karlsruhe-start-2027/"
+   "https://www.united-internet.de/jobs-karriere/stellenangebot/sf-5860-ausbildung-fachinformatiker-wmd-fachrichtung-systemintegration-in-karlsruhe-start-2027/",
+   "https://www.united-internet.de/jobs-karriere/stellenangebot/sf-6043-internal-auditor-revisor-wmd/",
+   "https://www.united-internet.de/jobs-karriere/stellenangebot/sf-5993-vorstandsreferent-wmd/"
   ],
   "was": "custom"
  },
@@ -14244,10 +14438,10 @@
   "was": "custom"
  },
  "ZDFonline": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
-   "crawl https://jobs.zdf.de/: 34 jobs, 0 in Germany, 0 match the board"
+   "crawl https://jobs.zdf.de/: 21 jobs, 0 in Germany, 0 match the board"
   ],
   "was": "custom"
  },
@@ -14323,7 +14517,7 @@
   "https://finanztip.jobs.personio.de/job/2889871": "2026-12-01",
   "https://finanztip.jobs.personio.de/job/2900372": "2026-11-30",
   "https://omos-media.jobs.personio.de/job/2645310": "2026-11-24",
-  "https://omos-media.jobs.personio.de/job/2729250": "2026-11-21",
+  "https://omos-media.jobs.personio.de/job/2729250": "2026-12-05",
   "https://omos-media.jobs.personio.de/job/2734154": "2026-11-30",
   "https://omos-media.jobs.personio.de/job/2857314": "2026-12-03",
   "https://omos-media.jobs.personio.de/job/2875469": "2026-11-25",
@@ -14349,7 +14543,7 @@
   "was": "custom"
  },
  "adidas": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "load https://careers.adidas-group.com: TimeoutError",
@@ -14479,7 +14673,7 @@
   "was": "unknown"
  },
  "bonprix": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://bonprix.jobs/de/job-portal: 0 jobs, 0 in Germany, 0 match the board"
@@ -14487,7 +14681,7 @@
   "was": "custom"
  },
  "clickworker GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.clickworker.com/careers/: 0 jobs, 0 in Germany, 0 match the board"
@@ -14503,7 +14697,7 @@
   "was": "custom"
  },
  "congstar GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.congstar.de/das-ist-congstar/jobs-karriere/: 0 jobs, 0 in Germany, 0 match the board"
@@ -14511,7 +14705,7 @@
   "was": "unknown"
  },
  "corporate benefits IT solutions GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.corporate-benefits.de/karriere: 0 jobs, 0 in Germany, 0 match the board"
@@ -14551,7 +14745,7 @@
   "was": "none"
  },
  "dm-drogerie markt GmbH + Co. KG": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://www.dm-jobs.de/: 0 jobs, 0 in Germany, 0 match the board"
@@ -14613,7 +14807,7 @@
   "was": "unknown"
  },
  "flowkey": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "https://flowkey.breezy.hr/json",
   "log": [
    "crawl https://flowkey.breezy.hr/: 0 jobs, 0 in Germany, 0 match the board"
@@ -14718,7 +14912,7 @@
   "was": "custom"
  },
  "kleinanzeigen.de GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://kleinanzeigendegmbh.careers.hibob.com/: 0 jobs, 0 in Germany, 0 match the board"
@@ -14770,7 +14964,8 @@
    "https://jobs.mbits.info/de\\\\\\",
    "https://jobs.mbits.info/-Programmierer*in",
    "https://jobs.mbits.info/apply?id=2b5b8c",
-   "https://jobs.mbits.info/apply?id=3a40d0"
+   "https://jobs.mbits.info/apply?id=3a40d0",
+   "https://jobs.mbits.info/de?id=2b5b8c"
   ],
   "was": "custom"
  },
@@ -14801,7 +14996,7 @@
   "was": "unknown"
  },
  "mobile.de GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://mobilede.careers.hibob.com/jobs: 0 jobs, 0 in Germany, 0 match the board"
@@ -15015,7 +15210,7 @@
   "was": "custom"
  },
  "wetter.com Group GmbH": {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "feed_was": "",
   "log": [
    "crawl https://karriere.wetter.com/en/jobs: 0 jobs, 0 in Germany, 0 match the board"
