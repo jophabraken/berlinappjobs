@@ -67,7 +67,7 @@ UPDATED = {
     'startup-jobs-berlin-english': '2026-10-10',              # PR #30
     'quereinstieg-app-entwicklung': '2026-11-06',   # internal guide links (6 Nov)
     'product-manager-werden': '2026-11-06',   # internal guide links (6 Nov)
-    'fintech-app-jobs-germany': '2026-11-06',   # internal guide links (6 Nov)
+    'fintech-app-jobs-germany': '2026-12-07',   # live counts ({{tokens}}), false Sept claims fixed (N26 "most engineering-heavy"), desc without the unverified "biggest sector" claim
     'english-speaking-tech-jobs-munich': '2026-11-06',   # internal guide links (6 Nov)
     'product-manager-jobs-germany': '2026-11-06',   # internal guide links (6 Nov)
     'english-speaking-tech-jobs-hamburg': '2026-11-23',   # live counts ({{tokens}}), comparison with Berlin rewritten, new desc without numbers
@@ -285,6 +285,18 @@ for a in ALL:
     open(os.path.join(d,"index.html"),"w",encoding='utf-8').write(render_article(a))
 
 # ---- guides hub ----
+HUB_DESC = "Practical guides to finding a job at the companies behind Germany's top apps: salaries, roles, cities, and how to get in. English and German."
+def hub_ld(url):
+    """CollectionPage + ItemList of the guide cards shown on the hub, and the breadcrumb shown above the H1 (all visible on the page)."""
+    items = [{"@type": "ListItem", "position": k, "url": f'{SITE}/guides/{a["slug"]}/', "name": a["title"]}
+             for k, a in enumerate([a for lang in ("en", "de") for a in ALL if a["lang"] == lang], 1)]
+    g = [{"@context": "https://schema.org", "@type": "CollectionPage", "@id": url, "url": url, "name": "Guides: App Jobs in Germany",
+          "description": HUB_DESC, "inLanguage": ["en", "de"], "isPartOf": {"@id": f"{SITE}/#website"},
+          "publisher": {"@id": f"{SITE}/#org"}, "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}},
+         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+             {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
+             {"@type": "ListItem", "position": 2, "name": "Guides", "item": url}]}]
+    return '\n'.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' for x in g)
 def hub():
     cards=""
     for lang,head in (("en","English"),("de","Deutsch")):
@@ -303,13 +315,15 @@ def hub():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="only light">
 <title>Guides: App Jobs in Germany | Berlin App Jobs</title>
-<meta name="description" content="Practical guides to finding a job at the companies behind Germany's top apps: salaries, roles, cities, and how to get in. English and German.">
+<meta name="description" content="{HUB_DESC}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Berlin App Jobs">
 <meta property="og:title" content="Guides: App Jobs in Germany"><meta property="og:url" content="{url}">
+<meta property="og:description" content="{HUB_DESC}">
 <link rel="icon" href="{FAV}">
 {fonts.HEAD}
 <style>{CSS}</style>
+{hub_ld(url)}
 </head>
 <body>
 {top_bar('en')}

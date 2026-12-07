@@ -529,45 +529,45 @@ ARTICLES2 += [
  "lang": "en",
  "title": "Fintech App Jobs in Germany: Who Is Hiring and in Which Roles",
  "metaTitle": "Fintech Jobs in Germany (2026): N26, Trade Republic, Scalable and More | Berlin App Jobs",
- "desc": "Fintech is the biggest single sector on Germany's app job market: over 200 open roles at N26, Scalable, Raisin, Trade Republic, Taxfix and others, mostly in English.",
+ "desc": "Which fintechs in Germany are hiring: Scalable Capital, SumUp, Trade Republic, Moss, Raisin, N26, Taxfix and more. Roles, cities, English-language jobs, pay.",
  "hreflang": None,
  "ctaHref": "/?city=Berlin&lg=en",
  "ctaLabel": "See English-language roles in Berlin",
  "related": ["english-speaking-tech-jobs-munich", "startup-jobs-berlin-english", "app-jobmarkt-deutschland-2026", "most-successful-apps-made-in-berlin"],
  "html": """
-<p>If you want to work on a finance app in Germany, the options are better than the headlines about fintech funding suggest. Fintech is the largest single sector on this board: the top fintech employers alone list more than 200 open roles, almost all of them in English. Data as of September 2026.</p>
+<p>If you want to work on a finance app in Germany, the options are better than the headlines about fintech funding suggest. Fintech is one of the biggest sectors on this board, and most of its roles are advertised in English. The numbers below are live from the companies' hiring systems ({{month}}).</p>
 
-<h2>The biggest fintech employers right now</h2>
+<h2>Fintech employers hiring right now</h2>
 <ul>
-<li>[[N26 AG|N26]] (Berlin): around 46 roles, the most engineering-heavy fintech on the list (about 18 engineering roles), plus product, marketing and operations.</li>
-<li>[[Scalable AG|Scalable Capital]] (Munich): around 36 roles, strong in operations, anti-financial-crime and data.</li>
-<li>[[Raisin SE|Raisin]] (Berlin): around 28 roles, from AI engineering to banking operations.</li>
-<li>[[Trade Republic Bank GmbH|Trade Republic]] (Berlin): around 27 roles, including backend engineering (yes, Haskell) and security.</li>
-<li>[[smava]] (Berlin): around 26 roles, many of them remote sales roles for credit specialists.</li>
-<li>[[Nufin GmbH|Moss]] (Berlin): around 23 roles in sales, support and applied AI.</li>
-<li>[[Taxfix SE|Taxfix]] (Berlin): around 18 roles, with a strong engineering and data focus.</li>
-<li>[[Vivid Money GmbH|Vivid Money]] (Berlin): around 13 roles, about half remote.</li>
-<li>[[SumUp]] (Berlin): around 10 roles, including Android and Go backend engineering.</li>
-<li>[[PAYBACK]] (Munich), [[IDnow GmbH|IDnow]] (Munich), [[WebID Solutions GmbH|WebID]] (Berlin), [[Star Finanz GmbH|Star Finanz]] (Hamburg) and [[ING Deutschland]] (Frankfurt): several roles each.</li>
+<li>[[Scalable AG|Scalable Capital]] (Munich and Berlin): {{co:Scalable AG}} open roles. Engineering is the biggest group, followed by operations, anti-financial-crime and client service.</li>
+<li>[[SumUp]] (Berlin): {{co:SumUp}} roles, including backend engineering (Kotlin, identity, cards), fraud prevention and field sales.</li>
+<li>[[Trade Republic Bank GmbH|Trade Republic]] (Berlin): {{co:Trade Republic Bank GmbH}} roles, many in finance, legal, treasury, marketing and trading operations, plus internships.</li>
+<li>[[Nufin GmbH|Moss]] (Berlin): {{co:Nufin GmbH}} roles in sales, finance and customer onboarding, many of them remote.</li>
+<li>[[smava]] (Berlin): {{co:smava}} roles, most of them remote sales roles for credit specialists, advertised in German.</li>
+<li>[[Raisin SE|Raisin]] (Berlin): {{co:Raisin SE}} roles in operations, product, design and audit.</li>
+<li>[[N26 AG|N26]] (Berlin): {{co:N26 AG}} roles, mostly legal, compliance, audit and risk, plus product and design.</li>
+<li>[[Taxfix SE|Taxfix]] (Berlin): {{co:Taxfix SE}} roles, most of them remote, from tax experts to product and growth marketing.</li>
+<li>[[Vivid Money GmbH|Vivid Money]] (Berlin): {{co:Vivid Money GmbH}} roles, several of them remote.</li>
+<li>[[PAYBACK]] (Munich), [[IDnow]] (Munich), [[WebID Solutions GmbH|WebID]] (Berlin), [[Star Finanz GmbH|Star Finanz]] (Hamburg) and [[ING Deutschland]] (Frankfurt): a few roles each.</li>
 </ul>
 
 <h2>Berlin, Munich, Frankfurt</h2>
-<p>Berlin is the clear centre of consumer fintech: N26, Trade Republic, Raisin, Taxfix, Moss, Vivid and SumUp all hire there. Munich has Scalable Capital and a strong identity-verification scene (IDnow). Frankfurt, despite being the banking capital, has comparatively few consumer app roles. Its fintech employers are more often B2B or bank-owned.</p>
+<p>Berlin is the clear centre of consumer fintech: N26, Trade Republic, Raisin, Taxfix, Moss, Vivid and SumUp all hire there. Munich has Scalable Capital, which also hires in Berlin, and a strong identity-verification scene (IDnow). Frankfurt, despite being the banking capital, has comparatively few consumer app roles. Its fintech employers are more often B2B or bank-owned.</p>
 
 <h2>What kind of roles fintechs hire for</h2>
-<p>Engineering is the largest group, but fintech has a distinctive second pillar: compliance and financial crime. Anti-money-laundering analysts, fraud prevention specialists, MLROs and regulatory roles make up a big share of openings, and they are a good entry point for people from banking or law. Data and AI roles are growing fast: several fintechs now advertise AI engineers and AI automation managers.</p>
+<p>Engineering is a big group, but fintech has a distinctive second pillar: compliance, risk and financial crime. Anti-money-laundering analysts, fraud prevention specialists, auditors and regulatory roles make up a large share of openings, and they are a good entry point for people from banking or law. Finance, tax and legal roles are common too. Several fintechs also advertise AI roles, from AI product managers to conversation designers.</p>
 
 <h2>Working in English</h2>
-<p>Almost every fintech role on this list is advertised in English, and the working language at N26, Trade Republic, Raisin, Scalable and SumUp is English. German is required mainly for customer-facing roles for the German market and for some regulatory roles.</p>
+<p>Most fintech roles on this list are advertised in English. N26, Trade Republic, Raisin, Moss and SumUp advertise almost all of their roles in English. German is required mainly for sales and customer-facing roles for the German market (smava's credit sales roles, for example) and for some regulatory roles.</p>
 
 <h2>Salary expectations</h2>
 <p>Fintechs rarely publish <a href="/guides/app-developer-salary-germany-2026/">salary ranges</a> in Germany. They do tend to pay at the upper end of the German market for engineering, often with equity or virtual shares on top. Ask for the range early in the process. Under the EU pay transparency directive, employers will have to share it before the first interview once Germany has passed its law.</p>
 """,
  "faq": [
    ["Which fintech companies in Germany are hiring?",
-    "Right now N26, Scalable Capital, Raisin, Trade Republic, smava, Moss, Taxfix, Vivid Money, SumUp, PAYBACK and IDnow, among others."],
+    "Right now ({{month}}) Scalable Capital, SumUp, Trade Republic, Moss, smava, Raisin, N26, Taxfix and Vivid Money, among others. Scalable Capital alone lists {{co:Scalable AG}} open roles."],
    ["Do German fintechs hire in English?",
-    "Yes. Almost all roles at N26, Trade Republic, Raisin, Scalable Capital, Taxfix and SumUp are advertised in English, and English is the working language."],
+    "Mostly, yes. N26, Trade Republic, Raisin, Moss and SumUp advertise almost all of their roles in English. Sales and customer-facing roles for the German market, and some regulatory roles, ask for German."],
    ["Which city is best for fintech jobs in Germany?",
     "Berlin, by a wide margin for consumer fintech apps. Munich follows with Scalable Capital and IDnow."]
  ]
