@@ -48,4 +48,9 @@ REGION = {
  'Wallenhorst': _NI, 'Twistringen': _NI, 'Lübben': _BB, 'Rottach-Egern': _BY, 'Emmelshausen': _RP,
  # BMW plant named in the job card (18 Oct)
  'Dingolfing': _BY,
+ # company cities that were missing (7 Dec; state checked against each company's postcode): their jobs had no addressRegion
+ # and were left out of the {{state:…}} counts (Bosch, TeamViewer, OBI, ZOXS, WEB.DE, Thalia, Würth, Miele, …)
+ 'Gerlingen': _BW, 'Göppingen': _BW, 'Künzelsau': _BW, 'Michelfeld': _BW, 'Wermelskirchen': _NW, 'Wesel': _NW,
+ 'Hagen': _NW, 'Gütersloh': _NW, 'Telgte': _NW, 'Montabaur': _RP, 'Dägeling': _SH, 'Lutherstadt Wittenberg': _ST,
+ 'Nortmoor': _NI,
 }
