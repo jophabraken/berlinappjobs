@@ -298,6 +298,7 @@
 "en/jobs/design/jena",
 "en/jobs/design/koeln",
 "en/jobs/design/rust",
+"en/jobs/developer/bremen",
 "en/jobs/developer/burgwedel",
 "en/jobs/developer/guetersloh",
 "en/jobs/developer/koeln",
@@ -366,6 +367,7 @@
 "en/jobs/ulm",
 "en/jobs/voelklingen",
 "en/jobs/wiesbaden",
+"en/jobs/wuerzburg",
 "jobs/bergkamen",
 "jobs/bonn",
 "jobs/braunschweig",
@@ -388,6 +390,7 @@
 "jobs/englischsprachig/krefeld",
 "jobs/englischsprachig/leipzig",
 "jobs/englischsprachig/nuernberg",
+"jobs/entwickler/bremen",
 "jobs/entwickler/burgwedel",
 "jobs/entwickler/guetersloh",
 "jobs/entwickler/koeln",
@@ -454,5 +457,6 @@
 "jobs/telgte",
 "jobs/ulm",
 "jobs/voelklingen",
-"jobs/wiesbaden"
+"jobs/wiesbaden",
+"jobs/wuerzburg"
 ]
