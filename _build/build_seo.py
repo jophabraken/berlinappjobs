@@ -68,7 +68,7 @@ UPDATED = {
     'quereinstieg-app-entwicklung': '2026-11-06',   # internal guide links (6 Nov)
     'product-manager-werden': '2026-11-06',   # internal guide links (6 Nov)
     'fintech-app-jobs-germany': '2026-12-07',   # live counts ({{tokens}}), false Sept claims fixed (N26 "most engineering-heavy"), desc without the unverified "biggest sector" claim
-    'english-speaking-tech-jobs-munich': '2026-11-06',   # internal guide links (6 Nov)
+    'english-speaking-tech-jobs-munich': '2026-12-14',   # live counts ({{tokens}}), Atolls/IONITY (0 roles) removed, Berlin comparison live; desc unchanged (was: internal guide links, 6 Nov)
     'product-manager-jobs-germany': '2026-11-06',   # internal guide links (6 Nov)
     'english-speaking-tech-jobs-hamburg': '2026-11-23',   # live counts ({{tokens}}), comparison with Berlin rewritten, new desc without numbers
     'agentur-oder-produktfirma': '2026-11-06',   # internal guide links (6 Nov)
@@ -76,7 +76,9 @@ UPDATED = {
     'app-jobmarkt-deutschland-2026': '2026-11-09',   # all counts live ({{tokens}}, live_numbers.py), new desc without numbers
     'remote-app-jobs-deutschland': '2026-11-09',   # live remote count
     'mobile-game-studios-germany': '2026-11-23',   # live hiring counts, studios without roles unlinked, link to /en/apps/games/
-    'app-jobs-nrw': '2026-11-30',   # Ströer line: group ads now listed once, under Ströer Media Brands (was: live counts, 23 Nov)
+    'app-jobs-nrw': '2026-12-14',   # fillibri line (no remote dev roles), clockin and 1. FC Köln (0 roles) out, no links to noindex company pages (was: Ströer line, 30 Nov)
+    'app-jobs-baden-wuerttemberg': '2026-12-14',   # live counts ({{tokens}}), employers with 0 roles removed, Bosch/TeamViewer/Wolters Kluwer added, new desc without numbers
+    'health-app-jobs-deutschland': '2026-12-14',   # live counts ({{tokens}}), komoot/Urban Sports (0 roles) removed, desc: komoot -> EGYM
     'app-jobs-frankfurt-rhein-main': '2026-11-23',   # live counts, employers without roles removed, new desc without numbers
 }
 def modified(a):
