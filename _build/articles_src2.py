@@ -344,39 +344,39 @@ ARTICLES2 += [
  "ctaLabel": "See English-language roles in Munich",
  "related": ["english-speaking-tech-jobs-hamburg", "startup-jobs-berlin-english", "fintech-app-jobs-germany", "app-jobs-muenchen"],
  "html": """
-<p>Munich has a reputation for being more German-speaking than Berlin. At the city's app companies that reputation is out of date. Of the 232 open roles at Munich app companies on this board, around 164, roughly 70 percent, are advertised in English. Data as of September 2026.</p>
+<p>Munich has a reputation for being more German-speaking than Berlin. At the city's app companies that reputation is out of date. Of the {{city:München}} open roles at Munich app companies on this board, {{en:München}} percent are advertised in English. The numbers are live from the companies' hiring systems ({{month}}).</p>
 
 <h2>Companies in Munich that hire in English</h2>
 <ul>
-<li>[[Scalable AG|Scalable Capital]]: all of its around 36 roles are in English, from engineering and data to operations and anti-financial-crime.</li>
-<li>[[CHECK24 GmbH|CHECK24]]: Germany's comparison giant runs a large English-speaking tech organisation, with around 20 English-language roles on top of its German ones.</li>
-<li>[[Flix SE|Flix]]: the FlixBus and FlixTrain company advertises its office roles in English.</li>
-<li>[[TeleClinic GmbH|TeleClinic]]: telemedicine, around 11 roles including product and AI automation.</li>
-<li>[[PAYBACK]]: around 10 roles in data, engineering and fraud prevention.</li>
-<li>[[Atolls]]: the company behind mydealz and other savings platforms, around 10 roles.</li>
-<li>[[IONITY GmbH|IONITY]]: the EV charging network, many roles hybrid or remote.</li>
-<li>[[IDnow GmbH|IDnow]], [[EGYM]], ryd, [[Holidu GmbH|Holidu]], Edurino and bitiba: a few English roles each.</li>
+<li>[[Scalable AG|Scalable Capital]]: {{co:Scalable AG}} open roles in Munich and Berlin, most of them in English, from engineering and data to operations and anti-financial-crime.</li>
+<li>[[Personio SE & Co KG|Personio]]: the HR software company advertises its roles in English, {{co:Personio SE & Co KG}} on this board, from sales to engineering.</li>
+<li>[[CHECK24 GmbH|CHECK24]]: Germany's comparison giant runs a large English-speaking tech organisation. Almost all of its {{co:CHECK24 GmbH}} roles on this board are in English, in Munich and other German offices.</li>
+<li>[[Flix SE|Flix]]: the FlixBus and FlixTrain company, {{co:Flix SE}} roles. Tech and office roles are mostly in English, operations roles in German, and many of the roles are in Berlin.</li>
+<li>[[EGYM]]: the fitness-tech company, {{co:EGYM}} roles, many of them in English.</li>
+<li>[[BMW GROUP|BMW]]: {{co:BMW GROUP}} roles on this board, mostly internships and working-student roles in software, data and AI. Some are advertised in English.</li>
+<li>[[Holidu GmbH|Holidu]]: the holiday-rental app advertises its roles in English, many of them in marketing and design.</li>
+<li>[[IDnow]], [[TeleClinic GmbH|TeleClinic]], [[PAYBACK]], bitiba, ryd, Limango and Edurino: a few English roles each.</li>
 </ul>
 
 <h2>Which roles are open in English</h2>
-<p>Engineering and data dominate: data platform engineers, data scientists, engineering leads, product owners and <a href="/guides/product-manager-jobs-germany/">product managers</a>. Operations, support and people roles are also often in English at the international companies, although customer-facing roles for the German market usually require German.</p>
+<p>Engineering is by far the biggest group, followed by people and finance, product, marketing, sales and data roles: platform and backend engineers, engineering leads, data scientists, product owners and <a href="/guides/product-manager-jobs-germany/">product managers</a>. Operations, support and people roles are also often in English at the international companies, although customer-facing roles for the German market usually require German.</p>
 
 <h2>Do you really not need German?</h2>
 <p>For the job itself, often not. For everything around it, German helps a lot: Munich is less international in daily life than Berlin, and bureaucracy, housing and social life are easier with at least basic German. Many companies offer German classes as a benefit. A practical rule: tech and data roles at international companies work in English, sales and support roles for German customers do not.</p>
 
 <h2>Munich vs Berlin for English speakers</h2>
-<p>Berlin has more than three times as many open roles at app companies (779 vs 232) and a slightly higher share in English (about 75 percent). Munich tends to pay more, with <a href="/guides/app-developer-salary-germany-2026/">higher salaries</a> for experienced engineers and a strong base of established, profitable companies. Rents are higher too. If you want the most options, start with Berlin. If you want fewer but often more senior and better-paid roles, Munich is worth a serious look.</p>
+<p>Berlin has many more open roles at app companies ({{city:Berlin}} vs {{city:München}}), and {{en:Berlin}} percent of them are advertised in English, against {{en:München}} percent in Munich. Munich tends to pay more, with <a href="/guides/app-developer-salary-germany-2026/">higher salaries</a> for experienced engineers and a strong base of established, profitable companies. Rents are higher too. If you want the most options, start with Berlin. If you want fewer but often more senior and better-paid roles, Munich is worth a serious look.</p>
 
 <h2>How to search efficiently</h2>
 <p>On this board you can filter by city and by ad language. Language is a good proxy, not a guarantee: an English ad usually means an English working language, but check the requirements section for "German is a plus" versus "fluent German required".</p>
 """,
  "faq": [
    ["Can I get a tech job in Munich without speaking German?",
-    "Yes. Around 70 percent of roles at Munich app companies are advertised in English, especially in engineering, data and product at companies like Scalable Capital, CHECK24, Flix, TeleClinic and PAYBACK."],
+    "Yes. {{en:München}} percent of roles at Munich app companies are advertised in English ({{month}}), especially in engineering, product and data at companies like Scalable Capital, Personio, CHECK24, Flix and EGYM."],
    ["Which companies in Munich hire in English?",
-    "Scalable Capital, CHECK24, Flix, TeleClinic, PAYBACK, Atolls, IONITY, IDnow, EGYM, Holidu and others."],
+    "Scalable Capital, Personio, CHECK24, Flix, EGYM, BMW, Holidu, IDnow, TeleClinic, PAYBACK and others."],
    ["Is Munich or Berlin better for English speakers?",
-    "Berlin has more than three times as many open app-company roles and a slightly higher English share. Munich often pays more and has many established companies, but daily life is more German-speaking."]
+    "Berlin has many more open app-company roles ({{city:Berlin}} vs {{city:München}} on this board) and a similar share in English. Munich often pays more and has many established companies, but daily life is more German-speaking."]
  ]
 },
 
@@ -473,38 +473,38 @@ ARTICLES2 += [
  "lang": "de",
  "title": "Jobs bei Health-Apps: DiGA, Telemedizin und Fitness-Apps in Deutschland",
  "metaTitle": "Health-App Jobs 2026: DiGA-Hersteller, Telemedizin, Fitness | Berlin App Jobs",
- "desc": "Wer in Deutschland Gesundheits-Apps baut und gerade einstellt: DiGA-Hersteller wie Vivira und NeuroNation, Telemedizin wie TeleClinic, Fitness-Apps wie Yazio und komoot.",
+ "desc": "Wer in Deutschland Gesundheits-Apps baut und gerade einstellt: DiGA-Hersteller wie Vivira und NeuroNation, Telemedizin wie TeleClinic, Fitness-Apps wie Yazio und EGYM.",
  "hreflang": None,
  "ctaHref": "/?disc=health",
  "ctaLabel": "Health-Stellen auf dem Board ansehen",
  "related": ["remote-app-jobs-deutschland", "product-manager-werden", "app-jobmarkt-deutschland-2026", "werkstudent-praktikum-app-jobs"],
  "html": """
-<p>Deutschland ist das einzige große Land, in dem Apps auf Rezept verschrieben und von der Krankenkasse bezahlt werden: die Digitalen Gesundheitsanwendungen, kurz DiGA. Dazu kommen Telemedizin, E-Rezept-Apps und ein großer Markt für Fitness- und Ernährungs-Apps. Welche dieser Firmen gerade einstellen, zeigt diese Übersicht. Stand: September 2026.</p>
+<p>Deutschland ist das einzige große Land, in dem Apps auf Rezept verschrieben und von der Krankenkasse bezahlt werden: die Digitalen Gesundheitsanwendungen, kurz DiGA. Dazu kommen Telemedizin, E-Rezept-Apps und ein großer Markt für Fitness- und Ernährungs-Apps. Welche dieser Firmen gerade einstellen, zeigt diese Übersicht. Stand: {{month}}.</p>
 
 <h2>DiGA-Hersteller</h2>
 <p>DiGA sind Medizinprodukte, die das Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM) prüft und in das offizielle DiGA-Verzeichnis aufnimmt. Unter den Firmen auf diesem Board:</p>
 <ul>
-<li>[[Vivira Health Lab GmbH|Vivira]] (München): Vivira bei Rückenschmerzen ist im DiGA-Verzeichnis gelistet. Offen sind unter anderem eine Chief-Product-Officer-Rolle und Vertrieb im eHealth-Außendienst.</li>
-<li>[[NeuroNation]] (Berlin): Neben dem Gehirntraining mit über 10 Mio. Installationen gibt es NeuroNation MED, ebenfalls im DiGA-Verzeichnis. Aktuell rund 9 offene Stellen, darunter Clinical Research.</li>
-<li>[[GOREHA GmbH|GOREHA]] (Berlin): digitale Reha und Nachsorge mit Caspar Health. Alle 5 Stellen voll remote, etwa ein Senior React Native Engineer.</li>
+<li>[[Vivira Health Lab GmbH|Vivira]] (München): Vivira bei Rückenschmerzen ist im DiGA-Verzeichnis gelistet. Aktuell {{co:Vivira Health Lab GmbH}} offene Stellen, unter anderem in Clinical Research, Qualitäts- und Regulatory-Management und im eHealth-Vertrieb.</li>
+<li>[[NeuroNation]] (Berlin): Neben dem Gehirntraining mit über 10 Mio. Installationen gibt es NeuroNation MED, ebenfalls im DiGA-Verzeichnis. Aktuell {{co:NeuroNation}} offene Stellen, darunter Clinical Research.</li>
+<li>[[GOREHA GmbH|GOREHA]] (Berlin): digitale Reha und Nachsorge mit Caspar Health. {{co:GOREHA GmbH}} offene Stellen, teils remote, etwa im Software Engineering für Healthcare-Integrationen.</li>
 </ul>
 <p>Typisch für DiGA-Firmen sind Rollen, die es bei anderen App-Firmen kaum gibt: Regulatory Affairs, Qualitätsmanagement nach Medizinprodukterecht, klinische Studien und Medical Affairs.</p>
 
 <h2>Telemedizin und E-Rezept</h2>
 <ul>
-<li>[[TeleClinic GmbH|TeleClinic]] (München): Online-Arztpraxis, rund 11 Stellen, von angestellten Ärztinnen und Ärzten bis Product und AI Automation.</li>
-<li>[[zollsoft GmbH|zollsoft]] (Jena): Praxissoftware und Videosprechstunden mit arzt-direkt, über 60 Stellen, rund die Hälfte remote.</li>
-<li>[[gematik]] (Berlin): die nationale Agentur hinter der E-Rezept-App, rund 13 Stellen, viele in IT.</li>
-<li>[[Bloomwell GmbH|Bloomwell]] (Frankfurt): Telemedizin-Plattform, rund 17 Stellen.</li>
+<li>[[TeleClinic GmbH|TeleClinic]] (München): Online-Arztpraxis, {{co:TeleClinic GmbH}} Stellen, etwa in Produktmanagement und UI/UX-Design.</li>
+<li>[[zollsoft GmbH|zollsoft]] (Jena): Praxissoftware und Videosprechstunden mit arzt-direkt, {{co:zollsoft GmbH}} Stellen, viele davon remote.</li>
+<li>[[gematik]] (Berlin): die nationale Agentur hinter der E-Rezept-App, {{co:gematik}} Stellen, die meisten in IT.</li>
+<li>[[Bloomwell GmbH|Bloomwell]] (Frankfurt): Telemedizin-Plattform, {{co:Bloomwell GmbH}} Stellen.</li>
 <li>gesund.de (München) und IhreApotheken.de: E-Rezept- und Apotheken-Apps.</li>
 </ul>
 
 <h2>Fitness, Ernährung und Frauengesundheit</h2>
 <ul>
-<li>[[Yazio]] (Erfurt): Kalorienzähler mit über 50 Mio. Installationen, sucht Senior Mobile Engineers (Kotlin Multiplatform), alle remote.</li>
-<li>[[komoot GmbH|komoot]]: Outdoor- und Fitness-Navigation mit über 10 Mio. Installationen, alle Stellen remote.</li>
+<li>[[Yazio]] (Erfurt): Kalorienzähler mit über 50 Mio. Installationen, stellt auch remote ein, zuletzt etwa im Product Analytics.</li>
 <li>[[Clue Period Tracker by BioWink|Clue]] (Berlin): Zyklus-App mit über 50 Mio. Installationen, unter anderem VP of Product.</li>
-<li>[[EGYM]] (München), [[Gymondo GmbH|Gymondo]] und [[Urban Sports GmbH|Urban Sports Club]] (Berlin).</li>
+<li>[[EGYM]] (München): Fitness-Technik für Studios und Firmenfitness, {{co:EGYM}} Stellen.</li>
+<li>[[Gymondo GmbH|Gymondo]] (Berlin): Online-Fitness, {{co:Gymondo GmbH}} Stellen.</li>
 </ul>
 
 <h2>Auch Krankenkassen bauen Apps</h2>
@@ -519,7 +519,7 @@ ARTICLES2 += [
    ["Welche DiGA-Hersteller stellen gerade ein?",
     "Auf diesem Board unter anderem Vivira (München) und NeuroNation (Berlin), deren Apps im DiGA-Verzeichnis stehen, sowie der Digital-Reha-Anbieter GOREHA."],
    ["Welche Health-App-Firmen bieten Remote-Jobs?",
-    "Unter anderem GOREHA, Yazio, komoot und zollsoft."]
+    "Unter anderem GOREHA, Yazio und zollsoft."]
  ]
 },
 
@@ -719,19 +719,19 @@ ARTICLES2 += [
 
 <h2>Köln: {{city:Köln}} Stellen</h2>
 <ul>
-<li>[[Ströer Digital Publishing GmbH|Ströer Digital Publishing]]: das Team hinter t-online. Die übrigen Digital-Stellen der Ströer-Gruppe, mehrere davon in Köln, stehen bei [[Ströer Media Brands GmbH|Ströer Media Brands]].</li>
+<li>Ströer Digital Publishing: das Team hinter t-online. Die Digital-Stellen der Ströer-Gruppe, mehrere davon in Köln, stehen bei [[Ströer Media Brands GmbH|Ströer Media Brands]] ({{co:Ströer Media Brands GmbH}} Stellen).</li>
 <li>[[FLOYT Mobility GmbH|FLOYT Mobility]] (billiger-mietwagen.de): {{co:FLOYT Mobility GmbH}} Stellen.</li>
 <li>[[Rausgegangen GmbH|Rausgegangen]]: die Event-App, {{co:Rausgegangen GmbH}} Stellen.</li>
 <li>[[AXA Deutschland|AXA]]: {{co:AXA Deutschland}} Stellen in Data, KI und Java-Entwicklung.</li>
 <li>[[DeepL SE|DeepL]]: der Übersetzer aus Köln mit über 10 Mio. Installationen. DeepL schreibt die meisten Stellen international aus, etwa in Berlin und Amsterdam.</li>
-<li>Außerdem [[Pixum]], [[Dyn Media GmbH|Dyn Media]] (Sport-Streaming), [[onvista media GmbH|onvista]] und der [[1. FC Köln]] (Vereins-App).</li>
+<li>Außerdem [[Pixum]], [[Dyn Media GmbH|Dyn Media]] (Sport-Streaming) und [[onvista media GmbH|onvista]].</li>
 </ul>
 <p>Alle Stellen: <a href="/jobs/koeln/">App-Jobs in Köln</a>.</p>
 
 <h2>Ruhrgebiet, Münster, Aachen und Bonn</h2>
 <ul>
 <li><b>Ruhrgebiet:</b> [[Machineseeker Group GmbH|Machineseeker]] in Essen ({{co:Machineseeker Group GmbH}} Stellen, darunter iOS- und Android-Entwicklung), [[Deichmann SE|Deichmann]] in Essen (Mobile App und E-Commerce) und [[G Data CyberDefense AG|G Data]] in Bochum (Mobile Security).</li>
-<li><b>Münster:</b> [[LVM Versicherung Münster a.G.|LVM]] ({{co:LVM Versicherung Münster a.G.}} Stellen, darunter Data Science und KI), [[fillibri GmbH & Co. KG|fillibri]] (Tank- und Lade-App, Entwicklerstellen remote) und clockin.</li>
+<li><b>Münster:</b> [[LVM Versicherung Münster a.G.|LVM]] ({{co:LVM Versicherung Münster a.G.}} Stellen, darunter Data Science und KI) und [[fillibri GmbH & Co. KG|fillibri]] (Tank- und Lade-App, {{co:fillibri GmbH & Co. KG}} Stellen im Software Solution Engineering).</li>
 <li><b>Aachen:</b> [[smartlab Innovationsgesellschaft mbH|smartlab]] mit der ladeapp für E-Autos ({{co:smartlab Innovationsgesellschaft mbH}} Stellen).</li>
 <li><b>Bonn und Meckenheim:</b> [[BWI GmbH|BWI]], der IT-Dienstleister der Bundeswehr ({{co:BWI GmbH}} Stellen, viele davon in Berlin, Bonn und München), und Aktion Mensch.</li>
 </ul>
@@ -755,56 +755,63 @@ ARTICLES2 += [
  "lang": "de",
  "title": "App-Jobs in Baden-Württemberg: Stuttgart, Karlsruhe, Walldorf und mehr",
  "metaTitle": "App-Jobs in Baden-Württemberg 2026: Stuttgart, Karlsruhe, Walldorf | Berlin App Jobs",
- "desc": "182 offene Stellen bei 22 App-Unternehmen in Baden-Württemberg: SAP, Nextcloud, Klett, Iteration One, Knuddels und mehr. Wer in Stuttgart, Karlsruhe und Walldorf einstellt.",
+ "desc": "App-Firmen in Baden-Württemberg mit offenen Stellen: Bosch, SAP, TeamViewer, Nextcloud, Iteration One und mehr. Wer in Stuttgart, Karlsruhe und Walldorf einstellt.",
  "hreflang": None,
  "ctaHref": "/?city=Stuttgart",
  "ctaLabel": "Stellen in Stuttgart ansehen",
  "related": ["app-jobs-nrw", "app-jobs-frankfurt-rhein-main", "remote-app-jobs-deutschland", "app-entwickler-gehalt-deutschland-2026"],
  "html": """
-<p>Baden-Württemberg ist das Land der Autobauer und Maschinenbauer, aber auch der Apps: Hier sitzen SAP, Nextcloud, ein Games-Cluster in Karlsruhe und viele Mittelständler mit eigenen Apps. Auf diesem Board sind es 22 App-Unternehmen mit 182 offenen Stellen. Und Stuttgart gehört laut StepStone zu den Städten mit den höchsten Gehältern für App-Entwickler. Stand: September 2026.</p>
+<p>Baden-Württemberg ist das Land der Autobauer und Maschinenbauer, aber auch der Apps: Hier sitzen SAP, Bosch, TeamViewer, Nextcloud, ein Games-Studio in Karlsruhe und viele Mittelständler mit eigenen Apps. Auf diesem Board haben App-Unternehmen aus Baden-Württemberg aktuell {{state:Baden-Württemberg}} offene Stellen, davon {{city:Stuttgart}} bei Firmen mit Sitz in Stuttgart. Und Stuttgart gehört laut StepStone zu den Städten mit den höchsten Gehältern für App-Entwickler. Stand: {{month}}.</p>
 
-<h2>Stuttgart: 66 Stellen</h2>
+<h2>Stuttgart: {{city:Stuttgart}} Stellen</h2>
 <ul>
-<li>[[Nextcloud]]: die Open-Source-Collaboration-Plattform, rund 22 Stellen, alle remote und auf Englisch.</li>
-<li>[[Ernst Klett Verlag GmbH|Ernst Klett]]: Lern-Apps wie der Green Line Vokabeltrainer, rund 27 Stellen, viele davon im Bildungsbereich.</li>
-<li>[[WGV-Informatik und Media GmbH|WGV]]: die Versicherungs-App MeineWGV, rund 10 Stellen.</li>
-<li>Kosmos, Fryd (Gartenplaner-App) und Palette CAD.</li>
+<li>[[Nextcloud]]: die Open-Source-Collaboration-Plattform, {{co:Nextcloud}} Stellen, alle remote und auf Englisch.</li>
+<li>[[S-Payment GmbH|S-Payment]]: Mobile Payment der Sparkassen, Stellen in Produktmanagement, Data und Software-Entwicklung.</li>
+<li>[[WGV-Informatik und Media GmbH|WGV]]: die Versicherungs-App MeineWGV, {{co:WGV-Informatik und Media GmbH}} Stellen.</li>
+<li>Außerdem [[Fryd GmbH|Fryd]] (Gartenplaner-App) und [[Palette CAD AG|Palette CAD]].</li>
 </ul>
 <p>Alle Stellen: <a href="/jobs/stuttgart/">App-Jobs in Stuttgart</a>.</p>
 
-<h2>Walldorf und Heidelberg</h2>
+<h2>Region Stuttgart: Bosch, TeamViewer, Wolters Kluwer</h2>
 <ul>
-<li>[[SAP]]: rund 25 Stellen auf diesem Board, vor allem Engineering und Data, fast alle auf Englisch. SAP hat weltweit viele weitere Stellen, auf diesem Board steht eine Auswahl aus Deutschland.</li>
-<li>mbits imaging (Heidelberg): die Radiologie-App mRay, rund 6 Stellen.</li>
+<li>[[Robert Bosch GmbH|Bosch]] (Gerlingen): {{co:Robert Bosch GmbH}} Stellen auf diesem Board, viele davon Praktika und Werkstudentenstellen in KI, Daten und Software, etwa bei Bosch eBike Systems in Reutlingen.</li>
+<li>[[TeamViewer]] (Göppingen): die Fernwartungs-Software, {{co:TeamViewer}} Stellen, alle auf Englisch, vor allem Vertrieb und Produktmanagement.</li>
+<li>[[Wolters Kluwer Tax & Accounting Deutschland GmbH|Wolters Kluwer]] (Ludwigsburg): Kanzlei- und Steuersoftware, viele Stellen auch in Berlin und Garching bei München.</li>
 </ul>
 
-<h2>Karlsruhe: kleiner Games-Cluster</h2>
+<h2>Walldorf und Heidelberg</h2>
+<ul>
+<li>[[SAP SE|SAP]]: {{co:SAP SE}} Stellen auf diesem Board, vor allem Engineering und Data, fast alle auf Englisch. SAP hat weltweit viele weitere Stellen, auf diesem Board steht eine Auswahl aus Deutschland.</li>
+<li>[[mbits imaging GmbH|mbits imaging]] (Heidelberg): die Radiologie-App mRay, {{co:mbits imaging GmbH}} Stellen, vor allem für Studierende.</li>
+<li>[[Verivox GmbH|Verivox]] (Heidelberg): das Vergleichsportal, {{co:Verivox GmbH}} Stellen, vor allem im Kreditvertrieb.</li>
+</ul>
+
+<h2>Karlsruhe: Games, Energie und Radio-Apps</h2>
 <ul>
 <li>[[Iteration One GmbH|Iteration One]]: Idle Nightclub Tycoon mit über 5 Mio. Installationen, sucht Game Designer, Game Engineers und User Acquisition.</li>
-<li>[[Knuddels - Chat und Spiele Community|Knuddels]]: Chat- und Spiele-Community, Stellen remote und mit Gehaltsangabe (Senior Data Science: 70.000 bis 90.000 Euro).</li>
+<li>[[EnBW AG|EnBW]]: der Energieversorger mit Apps für Strom und E-Mobilität, {{co:EnBW AG}} Stellen, viele davon für Werkstudierende.</li>
 <li>Audials: Radio- und Podcast-Apps.</li>
 </ul>
 
 <h2>Der Rest des Landes</h2>
 <ul>
-<li><b>Ulm:</b> LIQUI MOLY (rund 17 Stellen, viele Ausbildungsplätze) und Müller.</li>
-<li><b>Heilbronn:</b> Parfümerie Akzente (Parfumdreams) mit einer Senior-Mobile-App-Engineer-Stelle und UX/UI Design.</li>
+<li><b>Ulm:</b> [[Müller Handels GmbH & Co. KG|Müller]], die Drogeriekette mit eigener App.</li>
+<li><b>Heilbronn:</b> [[Parfümerie Akzente GmbH|Parfümerie Akzente]] (Parfumdreams) mit Stellen in Frontend-Entwicklung, Data und UX, viele davon in Düsseldorf und Hamburg. Außerdem sucht Würth aus Künzelsau in Heilbronn Leute für KI-Projekte.</li>
 <li><b>Freiburg:</b> Stay Informed, die Kita- und Schul-App mit über 1 Mio. Installationen.</li>
-<li><b>Offenburg:</b> sevDesk (Buchhaltungs-App), Stellen remote.</li>
-<li><b>Rust:</b> der Europa-Park mit seiner App, allerdings mit vielen Stellen im Parkbetrieb.</li>
-<li>Außerdem die SBK in Heidenheim, Solakon in Schwäbisch Hall und OUTLETCITY in Metzingen.</li>
+<li><b>Rust:</b> der Europa-Park mit seiner App, gesucht werden etwa Software Engineers und UX/UI Designer.</li>
+<li>Außerdem die SBK in Heidenheim und OUTLETCITY in Metzingen.</li>
 </ul>
 
 <h2>Gehalt und Arbeitsmarkt</h2>
-<p>Stuttgart liegt beim durchschnittlichen App-Entwickler-Gehalt laut StepStone bei rund 52.800 Euro und damit vor Hamburg, Berlin und Düsseldorf. Das liegt auch an der Konkurrenz durch Automobil- und Industrieunternehmen, die viele Software-Leute beschäftigen. Die Zahl der reinen App-Firmen ist kleiner als in Berlin, dafür sind Remote-Arbeitgeber wie Nextcloud und sevDesk eine Option, ohne umzuziehen.</p>
+<p>Stuttgart liegt beim durchschnittlichen App-Entwickler-Gehalt laut StepStone bei rund 52.800 Euro und damit vor Hamburg, Berlin und Düsseldorf. Das liegt auch an der Konkurrenz durch Automobil- und Industrieunternehmen, die viele Software-Leute beschäftigen. Die Zahl der reinen App-Firmen ist kleiner als in Berlin, dafür ist ein Remote-Arbeitgeber wie Nextcloud eine Option, ohne umzuziehen.</p>
 """,
  "faq": [
    ["Welche App-Firmen gibt es in Stuttgart?",
-    "Unter anderem Nextcloud, Ernst Klett (Lern-Apps), WGV, Kosmos und Fryd."],
+    "Unter anderem Nextcloud, S-Payment, WGV, Fryd und Palette CAD, in der Region außerdem Bosch (Gerlingen) und TeamViewer (Göppingen)."],
    ["Was verdienen App-Entwickler in Stuttgart?",
     "Laut StepStone im Durchschnitt rund 52.800 Euro und damit mehr als in Hamburg, Berlin oder Düsseldorf."],
    ["Gibt es Game-Studios in Baden-Württemberg?",
-    "Ja, vor allem in Karlsruhe: Iteration One (Idle Nightclub Tycoon) und Knuddels."]
+    "Ja, zum Beispiel Iteration One in Karlsruhe (Idle Nightclub Tycoon), das Studio sucht Game Designer, Game Engineers und User Acquisition."]
  ]
 },
 
