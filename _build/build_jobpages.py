@@ -229,6 +229,7 @@ except Exception: PINNED = {}
 JAVA_JUNK = re.compile(r'\s+(?:[a-z]\w*\.){3,}\w+@[0-9a-f]{6,}\b.*$', re.S)
 for c in COS:
     for jb in c.get('jobs') or []:
+        if jb['u'] in mapping: continue   # same ad listed under two companies (Douglas/Parfümerie Akzente): the first company in board order owns it, so its page doesn't flip between builds
         m = match(jb['u'])
         if not m or not m.get('desc'): continue
         desc = sanitize(m['desc'], jb['u'])
