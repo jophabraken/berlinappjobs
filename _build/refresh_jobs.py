@@ -282,9 +282,13 @@ def f_softgarden(feed):
     out = []
     for e in d.get('dataFeedElement', []):
         x = e.get('item') or e
-        a = ((x.get('jobLocation') or {}).get('address') or {})
-        out.append(dict(id=str((x.get('identifier') or {}).get('value', '')), url=x.get('url'), t=x.get('title', ''), locs=[a.get('addressLocality', '')],
-                        country=a.get('addressCountry', ''), desc=x.get('description', ''), pub=x.get('datePosted'), et=x.get('employmentType', ''), sal=''))
+        jl = x.get('jobLocation') or {}
+        jl = [l for l in jl if isinstance(l, dict)] if isinstance(jl, list) else [jl]   # since Dec 2026 some feeds send a list of locations (eurodata)
+        adrs = [l.get('address') or {} for l in jl] or [{}]
+        a, et = adrs[0], x.get('employmentType', '')
+        et = ', '.join(map(str, et)) if isinstance(et, list) else (et or '')   # since 10 Dec 2026 a list (["FULL_TIME"]); the list stopped every refresh from 11 Dec on
+        out.append(dict(id=str((x.get('identifier') or {}).get('value', '')), url=x.get('url'), t=x.get('title', ''), locs=[b.get('addressLocality', '') for b in adrs],
+                        country=a.get('addressCountry', ''), desc=x.get('description', ''), pub=x.get('datePosted'), et=et, sal=''))
     return out
 
 FETCHERS = {'greenhouse': f_greenhouse, 'lever': f_lever, 'ashby': f_ashby, 'personio': f_personio, 'smartrecruiters': f_smartrecruiters,
@@ -583,6 +587,7 @@ def repair_titles(cos, descs):
             jb['d'], jb['s'], jb['lang'] = discipline(t, '', text), seniority(t, ''), language(t, text)
             fixed[jb['u'].rstrip('/')] = jb
     for x in descs.values():
+        if isinstance(x.get('et'), list): x['et'] = ', '.join(map(str, x['et']))   # stored by the 10 Dec refresh (softgarden list); made text again here
         if ats_more.JAVA_REF.search(x.get('t') or '') or ats_more.JAVA_REF.search(x.get('et') or ''):
             m = ats_more.JAVA_REF.search(x.get('t') or '')
             x['t'] = ats_more.split_title(x.get('t') or '')[0]
