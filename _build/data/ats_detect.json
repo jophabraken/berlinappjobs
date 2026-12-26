@@ -1519,12 +1519,51 @@
    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203864.html",
    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203742.html",
    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203779.html",
-   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201564.html"
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201564.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200633.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202072.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203830.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200071.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201263.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202557.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201548.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203744.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203444.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203445.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202620.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202290.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203728.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202713.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199488.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203607.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201866.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202519.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202642.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203368.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203341.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203592.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203772.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203730.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197928.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203531.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203370.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203131.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203460.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203587.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200060.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201276.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203729.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202288.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200309.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200100.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202470.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.193382.html",
+   "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198221.html"
   ],
   "was": "custom"
  },
  "BNP Paribas S.A. Niederlassung Deutschland": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "load https://group.bnpparibas/en/careers/all-job-offers/bnp-paribas-personal-investors/germany: HTTPError",
@@ -2211,7 +2250,31 @@
    "https://www.bwi.de/karriere/stellenangebote/job/senior-service-technician-m-w-d-72311",
    "https://www.bwi.de/karriere/stellenangebote/job/head-of-access-management-und-portale-m-w-d-72274",
    "https://www.bwi.de/karriere/stellenangebote/job/head-of-privileged-access-management-m-w-d-72271",
-   "https://www.bwi.de/karriere/stellenangebote/job/it-architekt-enterprise-architecture-management-m-w-d-72286"
+   "https://www.bwi.de/karriere/stellenangebote/job/it-architekt-enterprise-architecture-management-m-w-d-72286",
+   "https://www.bwi.de/karriere/stellenangebote/job/it-architekt-enterprise-architecture-management-m-w-d-72286%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/assistant-service-management-pmo-m-w-d-72295%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/expert-sap-cloud-applikationsmanagement-m-w-d-72277%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/lead-expert-sap-cloud-applikationsmanagement-m-w-d-72280%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/associate-lead-auditor-m-w-d-72262%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/it-projektleiter-m-w-d-72265%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/associate-it-project-director-m-w-d-72268%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/senior-it-servicetechniker-m-w-d-72283%0A%20%0AViele%20Gr%C3%BC%C3%9Fe%20",
+   "https://www.bwi.de/karriere/stellenangebote/job/assistant-service-management-pmo-m-w-d-72295",
+   "https://www.bwi.de/karriere/stellenangebote/job/expert-sap-cloud-applikationsmanagement-m-w-d-72277",
+   "https://www.bwi.de/karriere/stellenangebote/job/lead-expert-sap-cloud-applikationsmanagement-m-w-d-72280",
+   "https://www.bwi.de/karriere/stellenangebote/job/associate-lead-auditor-m-w-d-72262",
+   "https://www.bwi.de/karriere/stellenangebote/job/it-projektleiter-m-w-d-72265",
+   "https://www.bwi.de/karriere/stellenangebote/job/associate-it-project-director-m-w-d-72268",
+   "https://www.bwi.de/karriere/stellenangebote/job/service-technician-m-w-d-72214",
+   "https://www.bwi.de/karriere/stellenangebote/job/senior-expert-bereich-fuhrungsinformationssysteme-m-w-d-72223",
+   "https://www.bwi.de/karriere/stellenangebote/job/senior-it-service-manager-unified-communication-video-und-webcollaboration-m-w-d-72202",
+   "https://www.bwi.de/karriere/stellenangebote/job/head-of-iam-pam-operations-m-w-d-72208",
+   "https://www.bwi.de/karriere/stellenangebote/job/senior-system-engineer-betrieb-sharepoint-application-m-w-d-m-w-d-72196",
+   "https://www.bwi.de/karriere/stellenangebote/job/associate-cyber-security-architect-malware-security-client-server-m-w-d-72139",
+   "https://www.bwi.de/karriere/stellenangebote/job/junior-operations-professional-m-w-d-72148",
+   "https://www.bwi.de/karriere/stellenangebote/job/system-engineer-itsm-m-w-d-72145",
+   "https://www.bwi.de/karriere/stellenangebote/job/teamleitung-im-betrieb-data-governance-support-m-w-d-72073",
+   "https://www.bwi.de/karriere/stellenangebote/job/it-rollout-manager-lan-wlan-m-w-d-72037"
   ],
   "was": "custom"
  },
@@ -2543,7 +2606,7 @@
   "was": "custom"
  },
  "CHECK24 GmbH": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [],
   "was": "custom"
@@ -2733,10 +2796,10 @@
   "was": "none"
  },
  "DERTOUR Deutschland GmbH": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
-   "crawl https://www.dertour-jobs.com/: 0 jobs, 0 in Germany, 0 match the board"
+   "crawl https://www.dertour-jobs.com/: 12 jobs, 0 in Germany, 0 match the board"
   ],
   "was": "custom"
  },
@@ -3474,7 +3537,20 @@
    "https://www.deichmann-karriere.de/jobs/2026-39818",
    "https://www.deichmann-karriere.de/jobs/2026-39817",
    "https://www.deichmann-karriere.de/jobs/2026-39815",
-   "https://www.deichmann-karriere.de/jobs/2026-39814"
+   "https://www.deichmann-karriere.de/jobs/2026-39814",
+   "https://www.deichmann-karriere.de/jobs/2026-39812",
+   "https://www.deichmann-karriere.de/jobs/2026-39811",
+   "https://www.deichmann-karriere.de/jobs/2026-39807",
+   "https://www.deichmann-karriere.de/jobs/2026-39806",
+   "https://www.deichmann-karriere.de/jobs/2026-39805",
+   "https://www.deichmann-karriere.de/jobs/2026-39802",
+   "https://www.deichmann-karriere.de/jobs/2026-39800",
+   "https://www.deichmann-karriere.de/jobs/2026-39798",
+   "https://www.deichmann-karriere.de/jobs/2026-39797",
+   "https://www.deichmann-karriere.de/jobs/2026-39796",
+   "https://www.deichmann-karriere.de/jobs/2026-39793",
+   "https://www.deichmann-karriere.de/jobs/2026-39792",
+   "https://www.deichmann-karriere.de/jobs/2026-39790"
   ],
   "was": "custom"
  },
@@ -3699,7 +3775,10 @@
    "https://jobs.tagesspiegel.de/job/projektleitung-hochbau-w-m-d.2100573135.html",
    "https://jobs.tagesspiegel.de/job/berater-fuer-datenschutz-informationssicherheit-und-ki-compliance-m-w-d.2095841775.html",
    "https://jobs.tagesspiegel.de/job/sales-representative-m-d-w-fuer-tabakwaren-vertrieb.2095808565.html",
-   "https://jobs.tagesspiegel.de/job/lagerlogistiker-m-w-d.2095807765.html"
+   "https://jobs.tagesspiegel.de/job/lagerlogistiker-m-w-d.2095807765.html",
+   "https://jobs.tagesspiegel.de/job/sachbearbeitung-m-w-d-fuer-den-bereich-bauprojektmanagement-in-der-abteilung-immobilienmanagement-ausland-im-vergleichbaren-gehobenen-dienst.2096470795.html",
+   "https://jobs.tagesspiegel.de/job/elektriker-m-w-d.2096498015.html",
+   "https://jobs.tagesspiegel.de/job/verwaltungswirt-in-m-w-d.2096406135.html"
   ],
   "was": "unknown"
  },
@@ -3775,7 +3854,7 @@
   "was": "custom"
  },
  "Deutscher Bundestag": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://www.bundestag.de/services/karriere/stellenausschreibungen/stellen: 0 jobs, 0 in Germany, 0 match the board"
@@ -4382,7 +4461,22 @@
    "https://careers.enbw.com/global/en/job/EBQEBQGLOBAL26363EXTERNALENGLOBAL/Werkstudent-Konzernentwicklung-Business-Transformation-w-m-d",
    "https://careers.enbw.com/global/en/job/EBQEBQGLOBAL26424EXTERNALENGLOBAL/Werkstudent-Intellectual-Property-Ideenmanagement-w-m-d",
    "https://careers.enbw.com/global/en/job/EBQEBQGLOBAL26364EXTERNALENGLOBAL/Praktikant-Konzernentwicklung-Business-Transformation-w-m-d",
-   "https://careers.enbw.com/global/en/job/EBQEBQGLOBAL26354EXTERNALENGLOBAL/Werkstudent-Vertragsmanagement-Erneuerbare-Energien-dezentral-w-m-d"
+   "https://careers.enbw.com/global/en/job/EBQEBQGLOBAL26354EXTERNALENGLOBAL/Werkstudent-Vertragsmanagement-Erneuerbare-Energien-dezentral-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26201EXTERNALDEDE/Dekontwerker-Verarbeitung-Neckarwestheim-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26354EXTERNALDEDE/Werkstudent-Vertragsmanagement-Erneuerbare-Energien-dezentral-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26188EXTERNALDEDE/Werkstudent-Enterprise-Mobility-Portale-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26021EXTERNALDEDE/Projektingenieur-Leit-und-Automatisierungstechnik-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26019EXTERNALDEDE/People-Lead-Core-IT-Infrastructure-Services-Connectivity-w-m-d-C-TIPI-P00012646",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26253EXTERNALDEDE/Konzernexperte-Langfriststrategie-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26010EXTERNALDEDE/Leiter-Bilanzierung-Handel-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25955EXTERNALDEDE/OT-Ingenieur-Offshore-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26363EXTERNALDEDE/Werkstudent-Konzernentwicklung-Business-Transformation-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26364EXTERNALDEDE/Praktikant-Konzernentwicklung-Business-Transformation-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL25780EXTERNALDEDE/Projektingenieur-Elektrotechnik-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26138EXTERNALDEDE/Werkstudent-w-m-d-Abrechnungsservice",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26049EXTERNALDEDE/Werkstudent-w-m-d-Kunden-Support",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL26208EXTERNALDEDE/Werkstudent-Kommunalservice-w-m-d",
+   "https://careers.enbw.com/de/de/job/EBQEBQGLOBAL24913EXTERNALDEDE/Fachmeister-Mechanik-w-m-d"
   ],
   "was": "custom"
  },
@@ -4403,7 +4497,7 @@
   "was": "custom"
  },
  "Ernst Klett Verlag GmbH": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://www.klett-gruppe.de/karriere/stellenangebote: 0 jobs, 0 in Germany, 0 match the board"
@@ -7087,7 +7181,37 @@
    "https://jobs.hoermann.de/?yid=5076&sid=dbf94cb0941409a919f2d8549960af09",
    "https://jobs.hoermann.de/?yid=5092&sid=dbf94cb0941409a919f2d8549960af09",
    "https://jobs.hoermann.de/?yid=4925&sid=dbf94cb0941409a919f2d8549960af09",
-   "https://jobs.hoermann.de/?yid=4426&sid=dbf94cb0941409a919f2d8549960af09"
+   "https://jobs.hoermann.de/?yid=4426&sid=dbf94cb0941409a919f2d8549960af09",
+   "https://jobs.hoermann.de/?yid=4963&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=5020&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=5032&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=5074&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=5075&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4910&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4737&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4940&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4975&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4911&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4929&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4977&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4936&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4976&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4999&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4670&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4841&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4894&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=5066&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4903&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4870&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4967&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4735&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4683&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4888&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=5065&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=5076&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=5092&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4925&sid=fa9721367df57730ba0e269529627819",
+   "https://jobs.hoermann.de/?yid=4426&sid=fa9721367df57730ba0e269529627819"
   ],
   "was": "custom"
  },
@@ -7360,7 +7484,7 @@
   "was": "join"
  },
  "JEANS FRITZ": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://karriere.jeans-fritz.com/karriere/: 0 jobs, 0 in Germany, 0 match the board"
@@ -8496,15 +8620,16 @@
   "was": "unknown"
  },
  "Lotum one GmbH": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
+   "load https://lotum.com/en/jobs: HTTPError",
    "job links too generic to crawl"
   ],
   "was": "custom"
  },
  "Lotum two GmbH": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://www.lotum.com: SiteChanged no job page with JobPosting data among 1 pages (site changed?)"
@@ -8529,7 +8654,7 @@
   "was": "custom"
  },
  "Luitpold-Apotheke": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://www.medikamente-per-klick.de/karriere: 0 jobs, 0 in Germany, 0 match the board"
@@ -9036,7 +9161,8 @@
    "https://karriere.modepark.de/stellenangebote/Filialleiter-m-w-d-Rohrbach-MODEPARK-ROeTHER--296633788",
    "https://karriere.modepark.de/stellenangebote/Mitarbeiter-Verkauf-Kasse-m-w-d-in-Teilzeit-Esslingen-am-Neckar-MODEPARK-ROeTHER--609962936",
    "https://karriere.modepark.de/stellenangebote/Praktikant-Filiale-m-w-d-Kerpen-Roether-Beteiligungs-GmbH--610220946",
-   "https://karriere.modepark.de/stellenangebote/IT-Data-Specialist-m-w-d-Hamburg-MODEPARK-ROeTHER--628749250"
+   "https://karriere.modepark.de/stellenangebote/IT-Data-Specialist-m-w-d-Hamburg-MODEPARK-ROeTHER--628749250",
+   "https://karriere.modepark.de/stellenangebote/Ausbildung-zum-Managementassistent-im-Einzelhandel-m-w-d-Karlsruhe-MODEPARK-ROeTHER--630917664"
   ],
   "was": "custom"
  },
@@ -9352,7 +9478,12 @@
    "https://karriere.mueller.de/jobposting/dbee36a044d183ff9547659b9173d4a9539d5e3c",
    "https://karriere.mueller.de/jobposting/f1066a4950834f78e659a6d0cd0a22a2082551a7",
    "https://karriere.mueller.de/jobposting/2cb0bff334e4eaa177829548d751f154c4514ed8",
-   "https://karriere.mueller.de/jobposting/a0f5a637b55c86821a0d88c82866350b095699d6"
+   "https://karriere.mueller.de/jobposting/a0f5a637b55c86821a0d88c82866350b095699d6",
+   "https://karriere.mueller.de/jobposting/a1caf2b2be7bea2e70bed49dab59e3f63395f69e",
+   "https://karriere.mueller.de/jobposting/5d492de84d117732fee1c8850ce6aa4517c338c1",
+   "https://karriere.mueller.de/jobposting/ddc413899597eba6e70611ee838ccf517cafebb2",
+   "https://karriere.mueller.de/jobposting/68bcd442af70509fde7164914e8c2a5cf3ad2617",
+   "https://karriere.mueller.de/jobposting/09f8130fa24375c4aad5d9cf508fcd15234afb95"
   ],
   "was": "custom"
  },
@@ -9434,7 +9565,7 @@
   "was": "unknown"
  },
  "Netto Marken-Discount Stiftung & Co. KG": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "load https://www.netto-online.de/karriere/Stellenangebote.chtm: HTTPError",
@@ -9443,7 +9574,7 @@
   "was": "custom"
  },
  "Neudorff": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [],
   "was": "custom"
@@ -9458,10 +9589,12 @@
   "was": "unknown"
  },
  "Nextcloud": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
+  "feed": "https://join.com/companies/nextcloud",
   "feed_was": "",
+  "found": "join",
   "log": [
-   "crawl https://nextcloud.com/jobs/: SiteChanged no job page with JobPosting data among 45 pages (site changed?)"
+   "join https://join.com/companies/nextcloud: 5 jobs, 5 in Germany, 2 match the board"
   ],
   "was": "custom"
  },
@@ -9731,7 +9864,8 @@
    "https://join.com/companies/berlinerverlag/17039170-head-of-cvds-homepage-management-w-m-d",
    "https://join.com/companies/berlinerverlag/17053125-politikredakteur-online-und-print-berliner-zeitung-w-m-d",
    "https://join.com/companies/berlinerverlag/17058196-praktikant-geopolitik-berliner-zeitung-w-m-d",
-   "https://join.com/companies/berlinerverlag/17038364-praktikant-lokalredaktion-berliner-zeitung-w-m-d"
+   "https://join.com/companies/berlinerverlag/17038364-praktikant-lokalredaktion-berliner-zeitung-w-m-d",
+   "https://join.com/companies/berlinerverlag/17072422-praktikant-lokalredaktion-berliner-zeitung-w-m-d"
   ],
   "was": "join"
  },
@@ -9768,10 +9902,10 @@
   "was": "custom"
  },
  "PAYBACK": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
-   "crawl https://jobs.payback.group/de_DE/careers: 23 jobs, 0 in Germany, 0 match the board"
+   "crawl https://jobs.payback.group/de_DE/careers: 11 jobs, 0 in Germany, 0 match the board"
   ],
   "was": "custom"
  },
@@ -10934,7 +11068,7 @@
   "was": "custom"
  },
  "Pflegecampus": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [],
   "was": "custom"
@@ -11286,7 +11420,7 @@
   "was": "unknown"
  },
  "Rheinbahn": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://www.rheinbahn.de/karriere/stellenmarkt: 0 jobs, 0 in Germany, 0 match the board"
@@ -11786,7 +11920,7 @@
   "was": "custom"
  },
  "SAP SE": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [],
   "was": "custom"
@@ -11828,7 +11962,7 @@
   "was": "custom"
  },
  "SIGNAL IDUNA Allgemeine Versicherung AG": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://karriere.signal-iduna.de/: 0 jobs, 0 in Germany, 0 match the board"
@@ -11860,7 +11994,7 @@
   "was": "custom"
  },
  "SWK AG": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://konzern.swk.de/de/karriere: 0 jobs, 0 in Germany, 0 match the board"
@@ -12415,7 +12549,7 @@
   "was": "custom"
  },
  "Siemens-Betriebskrankenkasse | SBK": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://www.sbk.org/karriere/stellenangebote/: SiteChanged no job page with JobPosting data among 26 pages (site changed?)"
@@ -12553,9 +12687,13 @@
   "was": "join"
  },
  "Star Finanz GmbH": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
+  "feed": "https://www.starfinanz.de/jobs/",
   "feed_was": "",
-  "log": [],
+  "found": "crawl",
+  "log": [
+   "crawl https://www.starfinanz.de/jobs/: 17 jobs, 16 in Germany, 0 match the board"
+  ],
   "was": "custom"
  },
  "StarBerry Games": {
@@ -12845,7 +12983,7 @@
   "was": "custom"
  },
  "Süwag Vertrieb AG & Co. KG": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "load https://karriere.suewag.com/go/S%C3%BCwag-Karriere/3833301/: HTTPError",
@@ -13232,7 +13370,13 @@
    "https://careers.tuigroup.com/en/job/heraklion/tui-sales-and-excursion-rep-polish-speaking-greece/2937/46944043904",
    "https://careers.tuigroup.com/en/job/sousse/junior-it-specialist/2937/48051865216",
    "https://careers.tuigroup.com/en/job/southampton/retail-travel-advisor/2937/48048325952",
-   "https://careers.tuigroup.com/en/job/southampton/retail-travel-advisor/2937/48048325888"
+   "https://careers.tuigroup.com/en/job/southampton/retail-travel-advisor/2937/48048325888",
+   "https://careers.tuigroup.com/en/job/dresden/reiseberater-kundenberater-m-w-d-in-dresden/2937/47992899840",
+   "https://careers.tuigroup.com/en/job/durham/retail-apprentice-travel-advisor/2937/47986616832",
+   "https://careers.tuigroup.com/en/job/newark-on-trent/retail-apprentice-travel-advisor/2937/47986616512",
+   "https://careers.tuigroup.com/en/job/ko-samui/tui-hotel-rep-german-speaking-local-residents/2937/47988562560",
+   "https://careers.tuigroup.com/en/job/luton/senior-hr-advisor-9-month-opportunity/2937/47968512640",
+   "https://careers.tuigroup.com/en/job/luton/senior-scheduling-and-slot-coordination-manager/2937/47963530688"
   ],
   "was": "custom"
  },
@@ -14226,7 +14370,7 @@
   "was": "custom"
  },
  "TeleClinic GmbH": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://jobs.teleclinic.com/de: SiteChanged no job page with JobPosting data among 14 pages (site changed?)"
@@ -15251,7 +15395,8 @@
    "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b140c6172a83*/",
    "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b1820edac390*/",
    "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b19944fba943*/",
-   "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b2e52b6826fb*/"
+   "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b2e52b6826fb*/",
+   "https://www.peek-und-cloppenburg.de/*wp_block_styles_on_demand_placeholder:6b2f9dcfd2645*/"
   ],
   "was": "unknown"
  },
@@ -15702,7 +15847,7 @@
   "was": "unknown"
  },
  "Vinted": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "https://careers.vinted.com/jobs",
   "log": [
    "crawl https://careers.vinted.com/: SiteChanged no job page with JobPosting data among 25 pages (site changed?)"
@@ -15883,7 +16028,7 @@
   "was": "unknown"
  },
  "WGV-Informatik und Media GmbH": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [],
   "was": "custom"
@@ -16509,7 +16654,7 @@
   "was": "custom"
  },
  "freenet.de GmbH": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://karriere.freenet-group.de/: SiteChanged no job page with JobPosting data among 1 pages (site changed?)"
@@ -16590,7 +16735,7 @@
   "was": "custom"
  },
  "klarmobil": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
   "log": [
    "crawl https://karriere.freenet-group.de/: SiteChanged no job page with JobPosting data among 1 pages (site changed?)"
@@ -16785,9 +16930,15 @@
   "was": "custom"
  },
  "petaFuel GmbH": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-26",
   "feed_was": "",
-  "log": [],
+  "log": [
+   "load https://www.petafuel.de/karriere/: URLError",
+   "load https://petafuel.de/karriere/systemadministrator: URLError",
+   "load https://petafuel.de/karriere/app-entwickler-mobile-payment/: URLError",
+   "load https://petafuel.de/karriere/ios-entwickler/: URLError",
+   "load https://petafuel.de/karriere/senior-android-app-entwickler/: URLError"
+  ],
   "was": "custom"
  },
  "s.Oliver": {
