@@ -1,11 +1,11 @@
-# Job refresh 2026-12-26
+# Job refresh 2026-12-27
 
-- API feeds: 264, failed: 28; custom career pages link-checked: 154 links, 0 removed
-- Jobs: 2189 → 2185 (new 22, closed 5, still open 1824)
+- API feeds: 264, failed: 29; custom career pages link-checked: 154 links, 0 removed
+- Jobs: 2185 → 2191 (new 11, closed 5, still open 1843)
 - Full descriptions read from job pages: 0 (custom career pages) + 0 (feeds without descriptions, 0 pages checked)
 - Companies that were shown as not hiring and now list jobs: 0
-- Hiring-system detection: 27 companies checked, 2 now read directly
-- Published salaries added: 14; companies kept as-is because of a suspicious result: 1
+- Hiring-system detection: 35 companies checked, 0 now read directly
+- Published salaries added: 2; companies kept as-is because of a suspicious result: 1
 - Jobs already on the board dropped by the app-impact rule (app_roles.py): 0 at 0 companies
 - Result: written
 
@@ -17,20 +17,22 @@
 - AVIRA (ashby): 33 ads from other employers dropped (EMPLOYER rule)
 - AVIRA (ashby): 33 new ads skipped, no impact on the app
 - Aktion Mensch e.V. (personio): 7 new ads skipped, no impact on the app
-- BMW GROUP (crawl): 39 new ads skipped, no impact on the app
-- BMW GROUP (crawl): 44 → 48 jobs (0 closed)
-- BWI GmbH (crawl): 16 new ads skipped, no impact on the app
+- BMW GROUP (crawl): 35 new ads skipped, no impact on the app
+- BMW GROUP (crawl): 48 → 53 jobs (0 closed)
+- BWI GmbH (crawl): 5 new ads skipped, no impact on the app
 - Blue Ocean Entertainment AG (personio): 4 new ads skipped, no impact on the app
 - Borussia Dortmund (softgarden): 24 new ads skipped, no impact on the app
 - Bundesliga Media GmbH (personio): 6 new ads skipped, no impact on the app
 - CEWE (workday): fetch failed, kept 6 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- CTS EVENTIM AG & Co. KGaA (workday): fetch failed, kept 6 jobs. HTTPError: HTTP Error 429: Too Many Requests
+- CTS EVENTIM AG & Co. KGaA (workday): 6 → 5 jobs (3 closed)
 - DATEV eG (workday): fetch failed, kept 56 jobs. HTTPError: HTTP Error 429: Too Many Requests
 - DER SPIEGEL GmbH & Co. KG (softgarden): 7 new ads skipped, no impact on the app
+- DTN Germany GmbH (workday): fetch failed, kept 0 jobs. HTTPError: HTTP Error 429: Too Many Requests
 - Debeka (workday): fetch failed, kept 16 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- Deichmann SE (crawl): 13 new ads skipped, no impact on the app
+- Deichmann SE (crawl): 8 new ads skipped, no impact on the app
 - EGYM (ashby): 2 new ads skipped, no impact on the app
-- EnBW AG (crawl): 15 new ads skipped, no impact on the app
+- EWE AG (workday): 7 → 6 jobs (1 closed)
+- EnBW AG (crawl): 1 new ads skipped, no impact on the app
 - Enpal B.V. (ashby): 159 new ads skipped, no impact on the app
 - Flaconi (greenhouse): 2 new ads skipped, no impact on the app
 - Flix SE (greenhouse): 1 new ads skipped, no impact on the app
@@ -45,26 +47,20 @@
 - Media Pioneer Publishing AG (personio): 13 new ads skipped, no impact on the app
 - Modepark Röther (crawl): 1 new ads skipped, no impact on the app
 - MyTherapy (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Müller Handels GmbH & Co. KG (crawl): 5 new ads skipped, no impact on the app
-- Nextcloud (join): 22 → 5 jobs (1 closed)
+- Müller Handels GmbH & Co. KG (crawl): 3 new ads skipped, no impact on the app
 - Openbank Deutschland AG (workday): fetch failed, kept 3 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- Ostdeutsche Medienholding GmbH (join): 1 new ads skipped, no impact on the app
 - PL Gutscheinsysteme GmbH (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - PowerUs (ashby): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - REGIOCAST GmbH & Co.KG (softgarden): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - S Broker AG & Co. KG (crawl): 16 ads from other employers dropped (EMPLOYER rule)
-- S-Bahn Berlin (crawl): 13 → 14 jobs (0 closed)
-- S-Payment GmbH (workday): 10 ads from other employers dropped (EMPLOYER rule)
-- S-Payment GmbH (workday): 7 → 4 jobs (3 closed)
+- S-Payment GmbH (workday): fetch failed, kept 4 jobs. HTTPError: HTTP Error 429: Too Many Requests
 - Schwarz Digits IT KG (crawl): 17 ads from other employers dropped (EMPLOYER rule)
 - Sdui (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - Springer Medizin Verlag GmbH (workday): fetch failed, kept 1 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- Star Finanz GmbH (crawl): 3 → 14 jobs (0 closed)
 - Ströer Digital Publishing GmbH (crawl): 11 ads from other employers dropped (EMPLOYER rule)
 - Ströer Media Brands GmbH (smartrecruiters): 1 ads from other employers dropped (EMPLOYER rule)
-- TUI Hotel Betriebsgesellschaft mbH (crawl): 6 new ads skipped, no impact on the app
+- Targobank AG (crawl): 8 → 7 jobs (1 closed)
 - Too Good To Go (greenhouse): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Trade Republic Bank GmbH (greenhouse): 32 → 32 jobs (1 closed)
 - Tripod Technology GmbH (personio): 1 new ads skipped, no impact on the app
 - Urban Sports GmbH (greenhouse): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - Volkswagen Group Charging GmbH (crawl): 45 ads from other employers dropped (EMPLOYER rule)
@@ -80,11 +76,7 @@
 - sevDesk GmbH (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - simpleclub GmbH (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - sipgate (crawl): fetch failed, kept 1 jobs. SiteChanged: no job page with JobPosting data among 1 pages (site changed?)
+- smava (greenhouse): 22 → 26 jobs (0 closed)
 - stashcat GmbH (crawl): 16 ads from other employers dropped (EMPLOYER rule)
 - tonies GmbH (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - zollsoft GmbH (personio): 1 new ads skipped, no impact on the app
-
-## Hiring systems found
-
-- Nextcloud: join (https://join.com/companies/nextcloud), had 22 jobs
-- Star Finanz GmbH: crawl (https://www.starfinanz.de/jobs/), had 3 jobs
