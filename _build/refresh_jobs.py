@@ -460,13 +460,16 @@ GONE_ERR = re.compile(r'HTTP Error (?:404|410)\b')
 report = []
 before_total = sum(len(c.get('jobs') or []) for c in B['companies'])
 new_desc, stats = [], dict(kept_failed=0, new=0, closed=0, updated=0, suspicious=0, salaries_added=0, promoted=0)
+crashed = []   # companies whose feed data raised an error (kept as they were)
 for (ats, feed), cos in feeds.items():
     raw = results.get((ats, feed))
-    for c in cos:
+    # One company whose feed sends something unexpected (softgarden lists instead of strings, 11-23 Dec) must not stop the
+    # whole refresh: the error is logged, that company keeps its jobs as they were, and the run goes on (see the rail below).
+    def refresh_company(c):
         old = c.get('jobs') or []
         promote = c.get('tier') in (2, 3)   # a "not hiring" company: listed only once its feed has German jobs
         if raw is None:
-            if promote: continue   # stays as it is; its failures don't count against the safety rail (see fail_share)
+            if promote: return   # stays as it is; its failures don't count against the safety rail (see fail_share)
             err = errors.get((ats, feed), '')
             if GONE_ERR.search(err) and old:
                 days = stale_for(c['n'], 'feed404')
@@ -474,10 +477,10 @@ for (ats, feed), cos in feeds.items():
                     stats['closed'] += len(old)
                     report.append(f'- {c["n"]} ({ats}): feed gone (404) for {days} days, removed {len(old)} jobs. {err}')
                     c['jobs'] = []; c['total'] = 0
-                    continue
+                    return
             stats['kept_failed'] += 1
             report.append(f'- {c["n"]} ({ats}): fetch failed, kept {len(old)} jobs. {err}')
-            continue
+            return
         stale_clear(c['n'], 'feed404')
         old_by = {}
         for jb in old:
@@ -549,11 +552,11 @@ for (ats, feed), cos in feeds.items():
         if role_dropped and not promote:
             report.append(f'- {c["n"]} ({ats}): {role_dropped} new ads skipped, no impact on the app')
         if not fresh and len(old) >= 5 and not emp_dropped and not role_dropped:   # the feed did answer with ads, just none that fit
-            stats['suspicious'] += 1; report.append(f'- {c["n"]} ({ats}): feed returned 0 German jobs (had {len(old)}), kept old jobs'); continue
+            stats['suspicious'] += 1; report.append(f'- {c["n"]} ({ats}): feed returned 0 German jobs (had {len(old)}), kept old jobs'); return
         if ats == 'ashby' and len(fresh) < len(old) / 2 and len(old) >= 4:
             days = stale_for(c['n'], 'shrink')
             if days < STALE_DAYS:
-                stats['suspicious'] += 1; report.append(f'- {c["n"]} (ashby): would shrink {len(old)} → {len(fresh)}, kept old jobs ({days} days so far)'); continue
+                stats['suspicious'] += 1; report.append(f'- {c["n"]} (ashby): would shrink {len(old)} → {len(fresh)}, kept old jobs ({days} days so far)'); return
             report.append(f'- {c["n"]} (ashby): shrink {len(old)} → {len(fresh)} accepted after {days} days in a row')
         stale_clear(c['n'], 'shrink')
         closed = len({j['u'] for j in old} - {j['u'] for j in fresh})
@@ -562,13 +565,21 @@ for (ats, feed), cos in feeds.items():
             flag = ' ⚠ big jump, worth a look' if len(fresh) >= max(3 * len(old), len(old) + 25) else ''
             cap_note = f', {over_cap} newer ads waiting (cap {cap})' if over_cap else ''
             report.append(f'- {c["n"]} ({ats}): {len(old)} → {len(fresh)} jobs ({closed} closed{cap_note}){flag}')
-        if promote and not fresh: continue   # still nothing in Germany: stays "not hiring", no report line
+        if promote and not fresh: return   # still nothing in Germany: stays "not hiring", no report line
         if promote:
             report.append(f'- {c["n"]} ({ats}): now hiring, {len(fresh)} jobs listed (was tier {c["tier"]}){f", {over_cap} more waiting (cap {cap})" if over_cap else ""}')
             c['tier'] = 1; stats['promoted'] += 1
         new_n = len({j['u'] for j in fresh} - {j['u'] for j in old})   # counted after the cap and duplicate check: what reaches the board
         stats['new'] += new_n; stats['updated'] += len(fresh) - new_n
         c['jobs'] = fresh; c['total'] = len(fresh)
+    for c in cos:
+        snap = (len(new_desc), dict(stats), len(report))
+        try:
+            refresh_company(c)
+        except Exception as e:
+            del new_desc[snap[0]:]; stats.clear(); stats.update(snap[1]); del report[snap[2]:]
+            stats['kept_failed'] += 1; crashed.append(c['n'])
+            report.append(f'- {c["n"]} ({ats}): ⚠ ERROR while reading the feed, kept {len(c.get("jobs") or [])} jobs. {type(e).__name__}: {str(e)[:120]}')
 
 # ---- card text in titles (ats_more.split_title): jobs kept from earlier runs, which the crawl doesn't reopen, are
 # cleaned here too, get the city the card named instead of "Deutschland", and are classified again from the clean title.
@@ -577,23 +588,27 @@ def repair_titles(cos, descs):
     fixed = {}
     for c in cos:
         for jb in c.get('jobs') or []:
-            t, card_loc = ats_more.split_title(jb['t'])
-            if t == jb['t'] or not t: continue
-            jb['t'] = t
-            if card_loc and jb.get('loc') in ('Deutschland', '', None):
-                gl = german_loc([card_loc]) or german_loc([_umlauts(card_loc)])
-                if gl and gl[0] not in ('Deutschland', 'Remote'): jb['loc'] = gl[0]
-            text = txt((descs.get(jb['u'].split('?')[0].rstrip('/')) or {}).get('desc'))
-            jb['d'], jb['s'], jb['lang'] = discipline(t, '', text), seniority(t, ''), language(t, text)
-            fixed[jb['u'].rstrip('/')] = jb
+            try:   # one odd job (a list where a string belongs) is logged and left as it is; the rest are still cleaned
+                t, card_loc = ats_more.split_title(jb['t'])
+                if t == jb['t'] or not t: continue
+                jb['t'] = t
+                if card_loc and jb.get('loc') in ('Deutschland', '', None):
+                    gl = german_loc([card_loc]) or german_loc([_umlauts(card_loc)])
+                    if gl and gl[0] not in ('Deutschland', 'Remote'): jb['loc'] = gl[0]
+                text = txt((descs.get(jb['u'].split('?')[0].rstrip('/')) or {}).get('desc'))
+                jb['d'], jb['s'], jb['lang'] = discipline(t, '', text), seniority(t, ''), language(t, text)
+                fixed[jb['u'].rstrip('/')] = jb
+            except Exception as e: report.append(f'- {c["n"]}: ⚠ ERROR cleaning title {str(jb.get("t"))[:60]!r}, left as it was. {type(e).__name__}: {str(e)[:80]}')
     for x in descs.values():
-        if isinstance(x.get('et'), list): x['et'] = ', '.join(map(str, x['et']))   # stored by the 10 Dec refresh (softgarden list); made text again here
-        if ats_more.JAVA_REF.search(x.get('t') or '') or ats_more.JAVA_REF.search(x.get('et') or ''):
-            m = ats_more.JAVA_REF.search(x.get('t') or '')
-            x['t'] = ats_more.split_title(x.get('t') or '')[0]
-            x['et'] = ats_more.JAVA_REF.sub('', x.get('et') or '').strip() or (m.group(0).strip() if m else '')   # keep the card's facts for employmentType
-            jb = fixed.get((x.get('url') or '').rstrip('/'))
-            if jb: x['loc'] = jb['loc']
+        try:
+            if isinstance(x.get('et'), list): x['et'] = ', '.join(map(str, x['et']))   # stored by the 10 Dec refresh (softgarden list); made text again here
+            if ats_more.JAVA_REF.search(x.get('t') or '') or ats_more.JAVA_REF.search(x.get('et') or ''):
+                m = ats_more.JAVA_REF.search(x.get('t') or '')
+                x['t'] = ats_more.split_title(x.get('t') or '')[0]
+                x['et'] = ats_more.JAVA_REF.sub('', x.get('et') or '').strip() or (m.group(0).strip() if m else '')   # keep the card's facts for employmentType
+                jb = fixed.get((x.get('url') or '').rstrip('/'))
+                if jb: x['loc'] = jb['loc']
+        except Exception as e: report.append(f'- ⚠ ERROR cleaning the description of {str(x.get("url"))[:80]}, left as it was. {type(e).__name__}: {str(e)[:80]}')
     return len(fixed)
 n_titles = repair_titles(B['companies'], DESC_BY_URL)
 if n_titles: report.append(f'- Card text removed from {n_titles} job titles (ats_more.split_title)')
@@ -628,6 +643,9 @@ def browser_alive(u):
         with urllib.request.urlopen(req, timeout=20) as r: return True
     except urllib.error.HTTPError as e: return e.code not in (404, 410)
     except Exception: return True
+def page_desc(page, u, t):
+    try: return ats_more.desc_from_page(page, u, t)
+    except Exception: return None   # odd JobPosting data on one page: no description, the job stays
 def desc_record(jb, raw, src):
     return {'src': src, 'id': jb['u'], 'url': jb['u'], 't': jb['t'], 'loc': jb.get('loc', ''), 'desc': raw['desc'], 'et': raw.get('et', ''),
             'pub': raw.get('pub') or jb.get('p') or '', 'rem': str(bool(jb.get('rem')))}
@@ -641,7 +659,7 @@ for c in custom:
     for jb in c['jobs']:
         page = (checked.get(jb['u']) or (None, None))[1]
         if page and jb['u'].rstrip('/') not in HAVE_DESC:
-            raw = ats_more.desc_from_page(page, jb['u'], jb['t'])
+            raw = page_desc(page, jb['u'], jb['t'])
             if raw and len(txt(raw['desc'])) >= 300:
                 new_desc.append(desc_record(jb, raw, 'page')); HAVE_DESC.add(jb['u'].rstrip('/')); desc_added['custom'] += 1
 BACKFILL_MAX = int(os.environ.get('BAJ_BACKFILL_MAX', '400'))
@@ -651,7 +669,7 @@ need = [(c, jb) for (ats, feed), cos in feeds.items() if ats not in ats_more.CRA
 with cf.ThreadPoolExecutor(12) as ex:
     pages_bf = list(ex.map(lambda cj: page_check(cj[1]['u'])[1], need))
 for (c, jb), page in zip(need, pages_bf):
-    raw = ats_more.desc_from_page(page, jb['u'], jb['t']) if page else None
+    raw = page_desc(page, jb['u'], jb['t']) if page else None
     if raw and len(txt(raw['desc'])) >= 300:
         new_desc.append(desc_record(jb, raw, 'page')); HAVE_DESC.add(jb['u'].rstrip('/')); desc_added['backfill'] += 1; NODESC.pop(jb['u'], None)
     elif page is not None:
@@ -688,6 +706,7 @@ fail_share = len(listed_err) / max(1, len(listed))
 hard = []
 if fail_share > 0.30: hard.append(f'{len(listed_err)}/{len(listed)} feeds failed ({fail_share:.0%} > 30%)')
 if after_total < before_total * 0.70: hard.append(f'total jobs would drop {before_total} → {after_total} (> 30%)')
+if len(crashed) > max(5, len(feeds) // 10): hard.append(f'{len(crashed)} companies raised an error (a code bug, not one odd feed)')   # don't freeze the whole board
 
 B['checked'] = f'{TODAY.day} {["Jan", "Feb", "March", "April", "May", "June", "July", "Aug", "Sept", "Oct", "Nov", "Dec"][TODAY.month - 1]} {TODAY.year}'
 head = [f'# Job refresh {TODAY.isoformat()}' + (' (dry run)' if DRY else ''), '',
@@ -697,6 +716,7 @@ head = [f'# Job refresh {TODAY.isoformat()}' + (' (dry run)' if DRY else ''), ''
         f'- Companies that were shown as not hiring and now list jobs: {stats["promoted"]}',
         f'- Hiring-system detection: {det_checked} companies checked, {len(detected)} now read directly' + (f' ({len(todo) - det_checked} left for the next run)' if len(todo) > det_checked else ''),
         f'- Published salaries added: {stats["salaries_added"]}; companies kept as-is because of a suspicious result: {stats["suspicious"]}',
+        f'- Companies kept as-is because their fetch failed: {stats["kept_failed"]}, of them because their feed data raised an error: {len(crashed)}' + (f' ⚠ {", ".join(crashed[:10])}' if crashed else ''),
         f'- Jobs already on the board dropped by the app-impact rule (app_roles.py): {role_total} at {len(role_report)} companies',
         f'- Result: ' + ('ABORTED, nothing written: ' + '; '.join(hard) if hard else ('not written (dry run)' if DRY else 'written')), '', '## Changes by company', '']
 det_part = (['', '## Hiring systems found', ''] + detected) if detected else []

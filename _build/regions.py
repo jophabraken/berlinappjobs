@@ -53,4 +53,8 @@ REGION = {
  'Gerlingen': _BW, 'Göppingen': _BW, 'Künzelsau': _BW, 'Michelfeld': _BW, 'Wermelskirchen': _NW, 'Wesel': _NW,
  'Hagen': _NW, 'Gütersloh': _NW, 'Telgte': _NW, 'Montabaur': _RP, 'Dägeling': _SH, 'Lutherstadt Wittenberg': _ST,
  'Nortmoor': _NI,
+ # job locations on /job/ pages without addressRegion (28 Dec): Wolters Kluwer (Garching, Ravensburg), Bundesliga Media
+ # (Unterföhring). Both German Garchings (bei München, an der Alz) are in Bayern. Halle stays out (Flaconi's is Halle (Saale), but
+ # the feed only says "Halle", and Halle (Westf.) is in NRW).
+ 'Garching': _BY, 'Unterföhring': _BY, 'Ravensburg': _BW,
 }
