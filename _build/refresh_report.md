@@ -1,11 +1,11 @@
-# Job refresh 2027-01-01
+# Job refresh 2027-01-02
 
-- API feeds: 264, failed: 32; custom career pages link-checked: 154 links, 0 removed
-- Jobs: 2157 → 2141 (new 3, closed 19, still open 1812)
-- Full descriptions read from job pages: 0 (custom career pages) + 0 (feeds without descriptions, 1 pages checked)
+- API feeds: 264, failed: 31; custom career pages link-checked: 154 links, 0 removed
+- Jobs: 2141 → 2143 (new 3, closed 1, still open 1819)
+- Full descriptions read from job pages: 0 (custom career pages) + 0 (feeds without descriptions, 0 pages checked)
 - Companies that were shown as not hiring and now list jobs: 0
 - Hiring-system detection: 0 companies checked, 0 now read directly
-- Published salaries added: 2; companies kept as-is because of a suspicious result: 1
+- Published salaries added: 1; companies kept as-is because of a suspicious result: 1
 - Jobs already on the board dropped by the app-impact rule (app_roles.py): 0 at 0 companies
 - Result: written
 
@@ -14,61 +14,55 @@
 - 1. FC Köln (personio): 10 new ads skipped, no impact on the app
 - AMBOSS (ashby): 1 new ads skipped, no impact on the app
 - ATP Autoteile GmbH (personio): fetch failed, kept 5 jobs. HTTPError: HTTP Error 404: Not Found
+- AUTOHERO (crawl): 43 → 44 jobs (0 closed)
 - AVIRA (ashby): 33 new ads skipped, no impact on the app
 - AVIRA (ashby): 35 ads from other employers dropped (EMPLOYER rule)
 - Aktion Mensch e.V. (personio): 7 new ads skipped, no impact on the app
-- BMW GROUP (crawl): 30 new ads skipped, no impact on the app
-- BMW GROUP (crawl): 59 → 60 jobs (0 closed, 6 newer ads waiting (cap 60))
-- BWI GmbH (crawl): 42 → 35 jobs (7 closed)
+- BMW GROUP (crawl): 28 new ads skipped, no impact on the app
 - Blue Ocean Entertainment AG (personio): 4 new ads skipped, no impact on the app
 - Borussia Dortmund (softgarden): 24 new ads skipped, no impact on the app
 - Bundesliga Media GmbH (personio): 6 new ads skipped, no impact on the app
 - CEWE (workday): fetch failed, kept 6 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- CTS EVENTIM AG & Co. KGaA (workday): fetch failed, kept 5 jobs. HTTPError: HTTP Error 429: Too Many Requests
+- CTS EVENTIM AG & Co. KGaA (workday): 5 → 5 jobs (1 closed)
 - DATEV eG (workday): fetch failed, kept 56 jobs. HTTPError: HTTP Error 429: Too Many Requests
 - DER SPIEGEL GmbH & Co. KG (softgarden): 7 new ads skipped, no impact on the app
 - DTN Germany GmbH (workday): fetch failed, kept 0 jobs. HTTPError: HTTP Error 429: Too Many Requests
 - Debeka (workday): fetch failed, kept 16 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- Deichmann SE (crawl): 9 new ads skipped, no impact on the app
+- Deichmann SE (crawl): 6 new ads skipped, no impact on the app
 - EGYM (ashby): 2 new ads skipped, no impact on the app
 - Enpal B.V. (ashby): 167 new ads skipped, no impact on the app
 - Flaconi (greenhouse): 2 new ads skipped, no impact on the app
 - Flix SE (greenhouse): 1 new ads skipped, no impact on the app
 - GetYourGuide (ashby): 2 new ads skipped, no impact on the app
+- Globus Fachmärkte (crawl): 7 new ads skipped, no impact on the app
 - Handelsblatt GmbH (crawl): fetch failed, kept 2 jobs. SiteChanged: no job page with JobPosting data among 2 pages (site changed?)
 - HelloFresh SE (greenhouse): 61 new ads skipped, no impact on the app
 - Hörmann KG Antriebstechnik (crawl): 30 new ads skipped, no impact on the app
 - InnoGames GmbH (lever): 1 new ads skipped, no impact on the app
 - Intelligent Apps GmbH (greenhouse): feed returned 0 German jobs (had 5), kept old jobs
-- Kaufmännische Krankenkasse - KKH (crawl): 2 new ads skipped, no impact on the app
 - LIQUI MOLY GmbH (personio): 18 new ads skipped, no impact on the app
+- LVM Versicherung Münster a.G. (crawl): 1 new ads skipped, no impact on the app
 - MAINGAU Energie GmbH (recruitee): 6 new ads skipped, no impact on the app
 - MILES Mobility GmbH (personio): 1 new ads skipped, no impact on the app
 - Media Pioneer Publishing AG (personio): 13 new ads skipped, no impact on the app
 - MyTherapy (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Müller Handels GmbH & Co. KG (crawl): 6 new ads skipped, no impact on the app
+- Müller Handels GmbH & Co. KG (crawl): 2 new ads skipped, no impact on the app
+- N26 AG (greenhouse): 11 → 12 jobs (0 closed)
 - Openbank Deutschland AG (workday): fetch failed, kept 3 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- Ostrom GmbH (ashby): 1 → 0 jobs (1 closed)
 - PL Gutscheinsysteme GmbH (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Personio SE & Co KG (personio): 56 → 56 jobs (1 closed)
 - PowerUs (ashby): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - REGIOCAST GmbH & Co.KG (softgarden): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Rexx Systems (crawl): 8 → 4 jobs (4 closed)
 - S Broker AG & Co. KG (crawl): 17 ads from other employers dropped (EMPLOYER rule)
-- S-Bahn Berlin (crawl): 10 → 8 jobs (2 closed)
+- S-Bahn Berlin (crawl): 1 new ads skipped, no impact on the app
 - S-Payment GmbH (workday): fetch failed, kept 1 jobs. HTTPError: HTTP Error 429: Too Many Requests
 - Schwarz Digits IT KG (crawl): 18 ads from other employers dropped (EMPLOYER rule)
 - Sdui (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - Springer Medizin Verlag GmbH (workday): fetch failed, kept 2 jobs. HTTPError: HTTP Error 429: Too Many Requests
-- Star Finanz GmbH (crawl): 12 → 13 jobs (0 closed)
 - Ströer Digital Publishing GmbH (crawl): 11 ads from other employers dropped (EMPLOYER rule)
 - Ströer Media Brands GmbH (smartrecruiters): 1 ads from other employers dropped (EMPLOYER rule)
-- TUI Hotel Betriebsgesellschaft mbH (crawl): 1 new ads skipped, no impact on the app
 - Too Good To Go (greenhouse): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Trade Republic Bank GmbH (greenhouse): 33 → 31 jobs (2 closed)
 - Tripod Technology GmbH (personio): 1 new ads skipped, no impact on the app
 - Urban Sports GmbH (greenhouse): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
-- Vattenfall Europe Sales GmbH (crawl): 4 → 2 jobs (2 closed)
 - Volkswagen Group Charging GmbH (crawl): 45 ads from other employers dropped (EMPLOYER rule)
 - Wolt (greenhouse): 17 new ads skipped, no impact on the app
 - Wolters Kluwer Tax & Accounting Deutschland GmbH (workday): fetch failed, kept 17 jobs. HTTPError: HTTP Error 429: Too Many Requests
@@ -77,7 +71,7 @@
 - ifap Service-Institut für Ärzte und Apotheker GmbH (workday): fetch failed, kept 5 jobs. HTTPError: HTTP Error 429: Too Many Requests
 - kfzteile24 GmbH (recruitee): 1 new ads skipped, no impact on the app
 - kv.digital GmbH (crawl): fetch failed, kept 1 jobs. SiteChanged: no job page with JobPosting data among 1 pages (site changed?)
-- momox SE (crawl): 38 ads from other employers dropped (EMPLOYER rule)
+- momox SE (crawl): 44 ads from other employers dropped (EMPLOYER rule)
 - nextbike (personio): 1 new ads skipped, no impact on the app
 - sevDesk GmbH (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
 - simpleclub GmbH (personio): fetch failed, kept 0 jobs. HTTPError: HTTP Error 404: Not Found
